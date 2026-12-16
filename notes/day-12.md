@@ -1,5 +1,7 @@
 # Day 12 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-12) · [Optional speaking/listening](supplement-week-03.md#day-12) · [Recall and timing guide](practice-guide.md). Reading statistics are text-internal practice, not verified labour-market data.
+
 > **Week 3** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 

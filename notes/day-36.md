@@ -1,5 +1,7 @@
 # Day 36 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-36) · [Optional speaking/listening](supplement-week-08.md#day-36) · [Recall and timing guide](practice-guide.md). The economic report is constructed language practice.
+
 > **Week 8** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -22,14 +24,14 @@ The Plusquamperfekt expresses an action that happened **before** another past ac
 
 ### Used with nachdem (after)
 
-**nachdem** requires a tense shift — the *nachdem*-clause uses Plusquamperfekt, the main clause uses Präteritum/Perfekt:
+For today's written past narrative, use Plusquamperfekt in the *nachdem*-clause and Präteritum/Perfekt in the main clause to make the sequence explicit. This is a practice model, not an absolute rule for every context:
 
 1. **Nachdem die Firma den Vertrag unterschrieben hatte, begann die Produktion.** (After the company had signed the contract, production began.)
 2. **Nachdem die Börse gefallen war, verkauften viele Anleger ihre Aktien.** (After the stock market had fallen, many investors sold their shares.)
 
 ### Used with bevor (before)
 
-While both clauses often use the same tense, Plusquamperfekt in the *bevor*-clause emphasizes the sequence:
+Both clauses can use the same tense. Alternatively, Plusquamperfekt marks whichever action occurred earlier; in the following example it is in the **main clause**, not the bevor-clause:
 
 3. **Bevor er die Firma gründete, hatte er zehn Jahre in der Branche gearbeitet.** (Before he founded the company, he had worked ten years in the industry.)
 

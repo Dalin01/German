@@ -1,5 +1,7 @@
 # Day 35 / 60
 
+> Regular review retained: 25 + 10 + 15 + 10 = 60 minutes. [Answer key](answer-keys.md#day-35) · [Optional speaking/listening](supplement-week-07.md#day-35) · [Practice guide](practice-guide.md). Rankings and investment figures are unverified practice context.
+
 > **Week 7** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -123,7 +125,7 @@ Im Bereich Datenschutz nimmt Deutschland eigentlich eine Vorreiterrolle ein. Die
 
 **Aufgabe:** Schreiben Sie einen Erörterungstext: „Soziale Medien — Fluch oder Segen?" Nennen Sie Argumente für und gegen Social Media. Verwenden Sie die Grammatik aus Woche 7.
 
-**Länge:** 10–12 Sätze
+**Länge:** 8–10 Sätze; plan 1 minute, write 7, check 2.
 
 **Must include:**
 - 2x Konjunktiv I (indirect speech: "Experten sagen..., Kritiker warnen...")

@@ -1,5 +1,7 @@
 # Day 55 / 60
 
+> Regular review retained: grammar 20, vocabulary 15, reading 15, writing 10 minutes. [Answer key](answer-keys.md#day-55) · [Optional speaking/listening](supplement-week-11.md#day-55) · [Practice guide](practice-guide.md). Essay exercises are not the telc semi-formal email task; see [separate telc practice](telc-practice.md).
+
 > **Week 11** | **Phase 3** | Exam Preparation & Text Types — 🔁 REVIEW DAY
 > ⏱ 60 minutes | Level: B2
 
@@ -7,7 +9,7 @@
 
 ## 🔁 Week 11 Review — Exam Preparation & Text Types
 
-### Review Topics (20 min)
+### Review topics — reference
 1. **Fehlerkorrektur** — CAVE method (Day 51)
 2. **Satztransformationen** — Active↔Passive, Clause↔Preposition, etc. (Day 52)
 3. **Sätze verbinden** — Combining choppy sentences into complex B2 writing (Day 53)
@@ -15,7 +17,7 @@
 
 ---
 
-### A. Redemittel für alle Textsorten — Complete Reference
+## 📝 Redemittel Review (15 min) — Reference and recall
 
 This is your **master reference** for B2 exam writing. Keep this page bookmarked!
 
@@ -52,9 +54,9 @@ This is your **master reference** for B2 exam writing. Keep this page bookmarked
 
 ---
 
-### B. Comprehensive Error Correction
+## 📖 Grammar Review (20 min) — Error correction and transformations
 
-**Find and correct ALL errors in this B2 exam-style text (15+ errors):**
+**Find and correct the errors in this constructed argumentation text.** This is editing practice, not the telc writing-task format. Do not rely on a fixed error count.
 
 > **Thema: Sollte das Wahlalter auf 16 gesenkt werden?**
 >
@@ -106,9 +108,9 @@ This is your **master reference** for B2 exam writing. Keep this page bookmarked
 
 ---
 
-### D. Writing Practice: B2 Erörterung (Full Essay)
+## ✍️ Writing Practice (10 min) — Short B2 Erörterung
 
-**Aufgabe:** Schreiben Sie eine vollständige Erörterung (10-12 Sätze) zum Thema:
+**Aufgabe:** Schreiben Sie einen kurzen argumentativen Text (8–10 Sätze) zum Thema. The original topic is retained; this is not a full timed telc email task.
 
 **„Sollten Fremdsprachen in der Schule ab der ersten Klasse Pflicht sein?"**
 

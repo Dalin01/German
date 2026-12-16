@@ -1,5 +1,7 @@
 # Day 38 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-38) · [Optional speaking/listening](supplement-week-08.md#day-38) · [Recall and timing guide](practice-guide.md). Employment law is simplified practice; exceptions and individual circumstances matter.
+
 > **Week 8** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -97,11 +99,11 @@ In Deutschland wird großer Wert auf den Schutz der Arbeitnehmer gelegt. Das deu
 
 **Arbeitszeit und Urlaub**
 
-Es darf in Deutschland grundsätzlich nicht mehr als 48 Stunden pro Woche gearbeitet werden. In der Regel wird eine 38- bis 40-Stunden-Woche vereinbart. Es wird mindestens 20 Tage bezahlter Urlaub pro Jahr gewährt — in vielen Branchen sind es 25 bis 30 Tage. Überstunden müssen entweder bezahlt oder durch Freizeit ausgeglichen werden.
+Die gesetzliche Regelarbeitszeit beträgt grundsätzlich acht Stunden pro Werktag, im Durchschnitt also 48 Stunden bei sechs Werktagen. Unter gesetzlichen Voraussetzungen ist eine zeitweise Verlängerung möglich. Häufig wird vertraglich eine kürzere Woche vereinbart. Der gesetzliche Mindesturlaub entspricht 20 Arbeitstagen bei einer Fünftagewoche. Die Behandlung von Überstunden hängt unter anderem von Vertrag und Tarifregelungen ab.
 
 **Kündigung und Schutz**
 
-Es darf nicht willkürlich gekündigt werden. Ab 6 Monaten Betriebszugehörigkeit gilt der Kündigungsschutz: Es muss ein triftiger Grund vorliegen. Bei größeren Entlassungen wird der Betriebsrat einbezogen, und es muss ein Sozialplan erstellt werden. Während der Schwangerschaft und Elternzeit darf grundsätzlich nicht gekündigt werden.
+Kündigungen müssen die geltenden Regeln beachten. Der allgemeine Schutz nach dem Kündigungsschutzgesetz gilt grundsätzlich nach mehr als sechs Monaten und in Betrieben mit regelmäßig mehr als zehn Arbeitnehmern; Sonderregeln können relevant sein. Bei Betriebsänderungen können Beteiligungsrechte des Betriebsrats und Sozialplanpflichten bestehen. Während Schwangerschaft und Elternzeit besteht besonderer Kündigungsschutz mit gesetzlichen Ausnahmen.
 
 **Gewerkschaften und Tarifverträge**
 
@@ -109,7 +111,7 @@ In Deutschland wird auf Branchenebene verhandelt. Die Gewerkschaften — wie IG 
 
 **Betriebsrat**
 
-In Unternehmen mit mehr als fünf Mitarbeitern kann ein Betriebsrat gewählt werden. Über wichtige Entscheidungen wie Arbeitszeiten, Überstunden und Sozialleistungen wird gemeinsam mit dem Betriebsrat entschieden. Es wird regelmäßig über die Interessen der Belegschaft beraten.
+In Betrieben mit in der Regel mindestens fünf ständigen wahlberechtigten Arbeitnehmern, von denen drei wählbar sind, kann ein Betriebsrat gewählt werden. Bei bestimmten Fragen wie Arbeitszeitgestaltung bestehen Mitbestimmungsrechte. Es wird regelmäßig über die Interessen der Belegschaft beraten.
 
 **Im internationalen Vergleich**
 
@@ -117,8 +119,8 @@ Während in vielen Ländern „at will" gekündigt werden kann, wird in Deutschl
 
 ### Verständnisfragen
 
-1. Wie viele Stunden darf in Deutschland maximal pro Woche gearbeitet werden?
-2. Ab wann gilt der Kündigungsschutz?
+1. Wie hoch ist die durchschnittliche gesetzliche Regelarbeitszeit bei sechs Werktagen, und kann sie zeitweise verlängert werden?
+2. Welche zwei Grundvoraussetzungen für den allgemeinen Kündigungsschutz nennt der Text?
 3. Was passiert, wenn Tarifverhandlungen scheitern?
 4. Ab wie vielen Mitarbeitern kann ein Betriebsrat gewählt werden?
 5. Was wird am deutschen System kritisiert?

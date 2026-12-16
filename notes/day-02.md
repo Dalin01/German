@@ -3,6 +3,8 @@
 > **Week 1** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
+> Original topic and 20/15/15/10-minute structure retained. [Optional speaking sub-note](supplement-day-02.md): describe a previous home or move.
+
 ---
 
 ## 📖 Grammar (20 min) — Perfekt vs. Präteritum: When to Use Which
@@ -11,7 +13,7 @@ Understanding when to use **Perfekt** (present perfect) versus **Präteritum** (
 
 ### Perfekt (Present Perfect) — haben/sein + Partizip II
 
-The **Perfekt** is the **go-to past tense** for spoken German and informal writing. It emphasizes the **result** or **completion** of an action with relevance to the present.
+The **Perfekt** is common in spoken German and informal writing, and can also be natural in formal emails. It describes past events; unlike English present perfect, it is not restricted to events with present relevance.
 
 **Formation**: haben/sein + past participle
 
@@ -26,13 +28,13 @@ The **Perfekt** is the **go-to past tense** for spoken German and informal writi
 
 **Use Perfekt for:**
 - **Conversational German** — everyday speech
-- **Completed actions** with present relevance
+- **Past actions**, with or without present relevance
 - **Life experiences** — "I have lived in Berlin"
 - **Recent events** — "I just ate lunch"
 
 ### Präteritum (Simple Past) — Single verb form
 
-The **Präteritum** is preferred in **formal writing, literature, and news reports**. It creates narrative flow and describes past events in sequence.
+The **Präteritum** is common in **narratives, literature, and news reports**. It creates narrative flow and describes past events in sequence. Formality alone does not require it, and it is not automatically wrong in conversation.
 
 **Formation for regular verbs**: stem + -te + endings
 
@@ -57,6 +59,8 @@ The **Präteritum** is preferred in **formal writing, literature, and news repor
 | wollen | ich wollte, er wollte | ich habe gewollt |
 | sollen | ich sollte, er sollte | ich habe gesollt |
 
+The modal Perfekt forms above apply when there is no accompanying infinitive. With another verb, use the double infinitive: *Ich habe arbeiten müssen; Ich habe kommen können.* For active practice today, the common *Ich musste arbeiten / Ich konnte kommen* is enough.
+
 **Use Präteritum for:**
 - **Formal writing** (reports, essays, literature)
 - **Storytelling** — narrative sequences
@@ -65,13 +69,13 @@ The **Präteritum** is preferred in **formal writing, literature, and news repor
 
 ### Key Decision Rule
 
-**Spoken German**: Use **Perfekt** (except for sein, haben, modals)
+**Spoken German**: **Perfekt** is often the most natural choice; Präteritum is especially common with sein, haben and modals. Usage varies by verb and region.
 - "Ich **habe** gestern Pizza **gegessen**." ✅
-- "Ich **aß** gestern Pizza." ❌ (too formal for speech)
+- "Ich **aß** gestern Pizza." — grammatical, but more narrative/bookish in many conversational settings.
 
 **Written German**: Use **Präteritum** for stories and reports
 - "Er **ging** ins Haus und **machte** das Licht an." ✅
-- "Er **ist** ins Haus **gegangen** und **hat** das Licht **angemacht**." ❌ (too choppy)
+- "Er **ist** ins Haus **gegangen** und **hat** das Licht **angemacht**." — also grammatical; natural in conversation or a personal account.
 
 ### Example Sentences
 
@@ -105,7 +109,7 @@ The **Präteritum** is preferred in **formal writing, literature, and news repor
 2. Sie hat jeden Abend gekocht.
 3. Wir haben uns jeden Tag um 7 Uhr getroffen.
 
-**Übung 3:** Which context calls for which tense? Write "Perfekt" or "Präteritum".
+**Übung 3:** Which tense would you normally choose in each context? Write "Perfekt", "Präteritum", or "either" and explain your choice. These are preferences, not absolute rules.
 
 1. Writing a formal email to your boss about yesterday's meeting: _______
 2. Telling a friend what you did on the weekend: _______
@@ -114,6 +118,8 @@ The **Präteritum** is preferred in **formal writing, literature, and news repor
 ---
 
 ## 📝 Wortschatz (15 min) — Haushalt & Wohnung (Household & Home)
+
+Use 3 minutes to recall yesterday's selected words, 8 to study this table, and 4 to produce four personal sentences without looking. Select 5–8 items for active use; revisit them next session, one week later and one month later. Keep the rest as reference vocabulary.
 
 | Deutsch | Artikel | Plural | English | Beispielsatz |
 |---------|---------|--------|---------|-------------|
@@ -179,6 +185,8 @@ Beantworte die Fragen auf Deutsch:
 
 **Länge:** 8–10 Sätze
 
+Within the 10 minutes: plan (1), write (7), check past forms and correct one sentence (2).
+
 **Hilfe:** 
 - Verwende **Perfekt** für Erfahrungen: "Ich **habe** schon in drei verschiedenen Wohnungen **gewohnt**."
 - Verwende **Präteritum** für das Erzählen: "Als ich Student **war**, **wohnte** ich in einer WG."
@@ -188,6 +196,21 @@ Beantworte die Fragen auf Deutsch:
 > *(Write your response here)*
 
 ---
+
+## Answer key — check within the existing study blocks
+
+<details>
+<summary>Grammar and reading answers</summary>
+
+**Übung 1 — suggested forms for the given contexts:** 1. hat … geregnet; 2. wohnte; 3. habe … getrunken; 4. kam … an; 5. Hast du schon das neue Restaurant ausprobiert? Other grammatical tense choices may be appropriate in a different style.
+
+**Übung 2:** 1. Ich wohnte drei Jahre in dieser Wohnung. 2. Sie kochte jeden Abend. 3. Wir trafen uns jeden Tag um sieben Uhr.
+
+**Übung 3:** 1. Either: Perfekt is natural in a formal email reporting an event; Präteritum can suit a narrative account, especially *war/hatte*. 2. Usually Perfekt, with frequent Präteritum forms of sein/haben/modals. 3. Usually Präteritum for a written story.
+
+**Reading — sample answers:** 1. 78 m², im dritten Stock. 2. Er ist sonnig, liegt nach Süden und bietet einen Blick über die Dächer. 3. Die U-Bahn ist fünf Minuten zu Fuß entfernt; Anna erwähnt außerdem eine Straßenbahn vor dem Haus. 4. Vorteile: helle Räume, ausgestattete Küche, Balkon, gute Lage, hilfsbereiter Vermieter. Nachteile: Straßenbahnlärm und gestiegene Nebenkosten. 5. Ungefähr 1.630 € laut Anzeige (1.450 € + ca. 180 €).
+
+</details>
 
 ## 🔄 Navigation
 

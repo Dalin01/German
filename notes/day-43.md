@@ -1,5 +1,7 @@
 # Day 43 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-43) · [Optional speaking/listening](supplement-week-09.md#day-43) · [Recall and timing guide](practice-guide.md). Historical detail and victim-count scope should be verified separately for factual use.
+
 > **Week 9** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 

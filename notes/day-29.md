@@ -1,5 +1,7 @@
 # Day 29 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-29) · [Optional speaking/listening](supplement-week-06.md#day-29) · [Recall and timing guide](practice-guide.md). This is a fictional political news summary, not current reporting.
+
 > **Week 6** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -123,7 +125,7 @@ Diese Woche standen sowohl innenpolitische als auch außenpolitische Themen im M
 
 **Klimapaket: Neue Maßnahmen beschlossen**
 
-Der Bundestag hat am Mittwoch ein erweitertes Klimapaket verabschiedet. Die neuen Maßnahmen sehen vor, dass nicht nur der Ausbau erneuerbarer Energien beschleunigt wird, sondern auch die energetische Sanierung von Gebäuden stärker gefördert wird. Die Opposition kritisierte das Paket als unzureichend: Weder gehe es weit genug, noch seien die Finanzierung ausreichend gesichert.
+Der Bundestag hat am Mittwoch ein erweitertes Klimapaket verabschiedet. Die neuen Maßnahmen sehen vor, dass nicht nur der Ausbau erneuerbarer Energien beschleunigt wird, sondern auch die energetische Sanierung von Gebäuden stärker gefördert wird. Die Opposition kritisierte das Paket als unzureichend: Weder gehe es weit genug, noch sei die Finanzierung ausreichend gesichert.
 
 **Bildungsreform: Debatte im Bundesrat**
 

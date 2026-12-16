@@ -1,5 +1,7 @@
 # Day 16 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-16) · [Optional speaking/listening](supplement-week-04.md#day-16) · [Recall and timing guide](practice-guide.md). Travel details/prices are practice, not current visitor information.
+
 > **Week 4** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -33,7 +35,7 @@ In everyday German, the present tense (Präsens) with a time marker is often use
 1. **Word order:** The conjugated form of *werden* takes position 2; the infinitive goes to the **end**.
    - **Ich werde im Sommer nach Griechenland fliegen.**
 
-2. **With modal verbs:** werden + infinitive of the modal + infinitive of the main verb → rare and often avoided. Use Präsens instead.
+2. **With modal verbs:** werden + main-verb infinitive + modal infinitive: *Ich werde morgen arbeiten müssen.* Often Präsens plus a time expression is sufficient: *Ich muss morgen arbeiten.*
 
 3. **Separable verbs stay together** at the end as their full infinitive:
    - **Wir werden morgen früh abfahren.** (We will depart early tomorrow.)

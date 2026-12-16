@@ -1,5 +1,7 @@
 # Day 37 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-37) · [Optional speaking/listening](supplement-week-08.md#day-37) · [Recall and timing guide](practice-guide.md). Banking prices, deductions and investment examples are not verified or personalised financial guidance.
+
 > **Week 8** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -93,7 +95,7 @@ Sie sind gerade nach Deutschland gezogen? Dann werden Sie schnell feststellen: D
 
 **Ein Konto eröffnen**
 
-Als Erstes sollten Sie ein Girokonto eröffnen. Ohne ein deutsches Bankkonto können Sie weder eine Wohnung mieten noch ein Gehalt empfangen. Die meisten Banken verlangen einen Personalausweis oder Reisepass und eine Meldebescheinigung. Bis Sie alle Unterlagen zusammen haben, wird wahrscheinlich eine Woche vergangen sein.
+Ein geeignetes Girokonto ist für Mietzahlungen und Gehaltseingänge praktisch. Es muss dafür nicht grundsätzlich ein deutsches Konto sein; auch andere geeignete SEPA-Konten können verwendet werden. Banken verlangen je nach Konto Identitäts- und gegebenenfalls Wohnsitznachweise. Bis Sie alle Unterlagen zusammen haben, wird vielleicht eine Woche vergangen sein.
 
 Online-Banken wie N26 oder DKB bieten kostenlose Girokonten an. Traditionelle Banken wie die Sparkasse oder Volksbank haben den Vorteil, dass sie überall Filialen und Geldautomaten haben.
 

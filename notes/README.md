@@ -1,7 +1,9 @@
 # B1 → B2 German in 12 Weeks — Table of Contents
 
 > 60 study days | 12 weeks | Mon–Fri | 60 min/day
-> Start: 2026-04-28 | End: 2026-07-18
+> Start: choose your actual start date; study days are relative.
+
+**Revision complete:** Original daily topics and regular sessions are retained throughout all 60 days. Focused corrections, keys and separate optional practice support have been added. Days 1–5 have inline keys; [Days 6–60 use the shared answer key](answer-keys.md). See the [practice guide](practice-guide.md) for recall/timing and [telc practice](telc-practice.md) for exam-specific exercises. Reading statistics and attributed reports are constructed learning material, not verified current facts.
 
 ---
 
@@ -16,6 +18,8 @@
 | 3 | Trennbare & Untrennbare Verben | Lebensmittel & Kochen (Food & Cooking) | [day-03](day-03.md) |
 | 4 | Dativ & Akkusativ: Prepositions | Einkaufen & Geschäfte (Shopping & Stores) | [day-04](day-04.md) |
 | 5 | 🔁 **Week 1 Review** | Mixed review | [day-05](day-05.md) |
+
+**Optional Week 1 sub-notes:** [routine and work](supplement-day-01.md), [housing experiences](supplement-day-02.md), [recipe explanation and listening](supplement-day-03.md), [shopping requests](supplement-day-04.md), [joint planning](supplement-day-05.md). Main lessons remain the default; sub-notes are not extra study days.
 
 ### Week 2 — Relationships & Communication
 
@@ -41,11 +45,11 @@
 
 | Day | Grammar | Vocab Theme | Link |
 |-----|---------|-------------|------|
-| 16 | Futur I & Vermutungen | Reisen & Verkehrsmittel | [day-16](day-16.md) |
-| 17 | Temporale Nebensätze (sobald, solange, bis) | Unterkunft & Hotel | [day-17](day-17.md) |
-| 18 | Lokale Präpositionen Advanced | Orientierung & Wegbeschreibung | [day-18](day-18.md) |
-| 19 | Adjektivdeklination Typ 1 & 2 | Kultur & Sehenswürdigkeiten | [day-19](day-19.md) |
-| 20 | 🔁 **Week 4 Review** | Travel & Culture recap | [day-20](day-20.md) |
+| 16 | Futur I & Vermutungen | Reisen & Urlaub | [day-16](day-16.md) |
+| 17 | Temporale Nebensätze (als, wenn, bevor, nachdem) | Verkehr & Transport | [day-17](day-17.md) |
+| 18 | Lokale Präpositionen Advanced | Kultur & Traditionen | [day-18](day-18.md) |
+| 19 | Adjektivdeklination Typ 1 | Sehenswürdigkeiten & Natur | [day-19](day-19.md) |
+| 20 | 🔁 **Week 4 Review** + Typ 2 adjective declension | Travel & Culture recap | [day-20](day-20.md) |
 
 ---
 
@@ -56,9 +60,9 @@
 | Day | Grammar | Vocab Theme | Link |
 |-----|---------|-------------|------|
 | 21 | Adjektivdeklination Typ 3 | Körper & Gesundheit | [day-21](day-21.md) |
-| 22 | Konjunktiv II Vergangenheit | Krankheit & Arztbesuch | [day-22](day-22.md) |
-| 23 | Konzessivsätze (obwohl, trotzdem, selbst wenn) | Ernährung & Fitness | [day-23](day-23.md) |
-| 24 | Partizip I & II als Adjektive | Psychische Gesundheit & Wohlbefinden | [day-24](day-24.md) |
+| 22 | Konjunktiv II Vergangenheit | Sport & Fitness | [day-22](day-22.md) |
+| 23 | Konzessivsätze (obwohl, trotzdem, dennoch, trotz) | Ernährung & Diät | [day-23](day-23.md) |
+| 24 | Partizip I & II als Adjektive | Wellness & Stressbewältigung | [day-24](day-24.md) |
 | 25 | 🔁 **Week 5 Review** + n-Deklination | Health & Wellbeing recap | [day-25](day-25.md) |
 
 ### Week 6 — Environment & Society
@@ -75,11 +79,11 @@
 
 | Day | Grammar | Vocab Theme | Link |
 |-----|---------|-------------|------|
-| 31 | Konjunktiv I (Indirekte Rede) | Digitalisierung & Internet | [day-31](day-31.md) |
-| 32 | Erweiterte Partizipialphrasen | Künstliche Intelligenz & Robotik | [day-32](day-32.md) |
-| 33 | Modalpartikeln (doch, mal, ja, halt) | Soziale Medien & Kommunikation | [day-33](day-33.md) |
-| 34 | Funktionsverbgefüge (NVV) | Datenschutz & Sicherheit | [day-34](day-34.md) |
-| 35 | 🔁 **Week 7 Review** | Technology & Modern Life recap | [day-35](day-35.md) |
+| 31 | Konjunktiv I (Indirekte Rede) | Technologie & Internet | [day-31](day-31.md) |
+| 32 | Konjunktiv I continued | Digitalisierung & Datenschutz | [day-32](day-32.md) |
+| 33 | Erweiterte Partizipialkonstruktionen | Innovation & Forschung | [day-33](day-33.md) |
+| 34 | Modalpartikeln (doch, mal, ja, halt) | Soziale Medien & Apps | [day-34](day-34.md) |
+| 35 | 🔁 **Week 7 Review** + Funktionsverbgefüge | Technology & Modern Life recap | [day-35](day-35.md) |
 
 ### Week 8 — Economy & Finance
 
@@ -88,7 +92,7 @@
 | 36 | Plusquamperfekt | Wirtschaft & Handel | [day-36](day-36.md) |
 | 37 | Futur II | Bankwesen & Finanzen | [day-37](day-37.md) |
 | 38 | Subjektlose Passivkonstruktionen | Arbeitnehmerrechte & Gewerkschaften | [day-38](day-38.md) |
-| 39 | Konditionalsätze Advanced (falls, sofern, vorausgesetzt) | Unternehmen & Gründung | [day-39](day-39.md) |
+| 39 | Konditionalsätze (wenn, falls, sofern) | Versicherungen & Verträge | [day-39](day-39.md) |
 | 40 | 🔁 **Week 8 Review** + Irreale Konditionalsätze | Economy & Finance recap | [day-40](day-40.md) |
 
 ---
@@ -138,6 +142,27 @@
 ---
 
 ## Quick Reference
+
+### Optional practice index
+
+Every week has topic-matched speaking tasks and partner/TTS listening with a key. Pick one useful exercise, not a second compulsory course. See each note for timing substitutions. Weeks 2–12 use one weekly note with five daily sections.
+
+| Week | Supplementary note |
+|---|---|
+| 1 | [Day 1](supplement-day-01.md), [Day 2](supplement-day-02.md), [Day 3](supplement-day-03.md), [Day 4](supplement-day-04.md), [Day 5](supplement-day-05.md) |
+| 2 | [Relationships & communication](supplement-week-02.md) |
+| 3 | [Work & education](supplement-week-03.md) |
+| 4 | [Travel & culture](supplement-week-04.md) |
+| 5 | [Health & wellbeing](supplement-week-05.md) |
+| 6 | [Environment & community](supplement-week-06.md) |
+| 7 | [Tech & digital life](supplement-week-07.md) |
+| 8 | [Finance, contracts & work](supplement-week-08.md) |
+| 9 | [Culture & personal experiences](supplement-week-09.md) |
+| 10 | [Education & learning](supplement-week-10.md) |
+| 11 | [Exam communication & correction](supplement-week-11.md) |
+| 12 | [Readiness & real-life transfer](supplement-week-12.md) |
+
+[Answer keys](answer-keys.md) · [telc tasks and official sources](telc-practice.md) · [Recall/error log](practice-guide.md)
 
 | Symbol | Meaning |
 |--------|---------|

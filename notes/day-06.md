@@ -1,5 +1,7 @@
 # Day 6 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-06) · [Optional speaking/listening](supplement-week-02.md#day-06) · [Recall and timing guide](practice-guide.md). Reading figures/events are constructed practice, not verified current reporting.
+
 > **Week 2** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 

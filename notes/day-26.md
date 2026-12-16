@@ -1,5 +1,7 @@
 # Day 26 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-26) · [Optional speaking/listening](supplement-week-06.md#day-26) · [Recall and timing guide](practice-guide.md). Policy mechanisms/statistics are simplified practice; check current official sources separately.
+
 > **Week 6** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 

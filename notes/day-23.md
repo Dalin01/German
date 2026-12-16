@@ -1,5 +1,7 @@
 # Day 23 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-23) · [Optional speaking/listening](supplement-week-05.md#day-23) · [Recall and timing guide](practice-guide.md). Percentages and study claims are unverified practice context; seek qualified nutritional advice for real decisions.
+
 > **Week 5** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -135,7 +137,7 @@ Deutschland hat sich zum größten Markt für vegetarische und vegane Produkte i
 
 **Kritik und Gegenargumente**
 
-Trotz des positiven Trends gibt es auch Kritik. Manche Ernährungsexperten warnen, dass eine rein vegane Ernährung zu Nährstoffmängeln führen kann, wenn man nicht auf ausgewogene Mahlzeiten achtet. Eiweiß, Vitamin B12 und Eisen müssen bei veganer Ernährung bewusst supplementiert werden. Dennoch bestätigen die meisten Studien: Eine gut geplante pflanzliche Ernährung kann sehr gesund sein.
+Trotz des positiven Trends gibt es auch Kritik. Eine vegane Ernährung muss sorgfältig geplant werden, insbesondere die Versorgung mit Vitamin B12. Auch die Aufnahme anderer Nährstoffe wie Eiweiß und Eisen sollte beachtet werden. Ob weitere Ergänzungen nötig sind, sollte individuell mit qualifizierten Fachpersonen geklärt werden. Eine gut geplante pflanzliche Ernährung kann gesund sein.
 
 **Die Zukunft**
 

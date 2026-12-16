@@ -1,5 +1,7 @@
 # Day 14 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-14) · [Optional speaking/listening](supplement-week-03.md#day-14) · [Recall and timing guide](practice-guide.md).
+
 > **Week 3** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -59,7 +61,7 @@ Indirect questions are more polite and formal than direct questions. They're ess
 **Instead of:** Ist die Stelle noch frei?
 **Write:** Könnten Sie mir mitteilen, ob die Stelle noch frei ist?
 
-### Övningar (Exercises)
+### Übungen (Exercises)
 
 **1.** Make these questions indirect:
 - Wo ist die Kantine? → Wissen Sie, ________________________?
@@ -67,9 +69,9 @@ Indirect questions are more polite and formal than direct questions. They're ess
 - Arbeiten Sie schon lange hier? → Darf ich fragen, ________________________?
 
 **2.** Choose "ob" or question word:
-- Ich möchte wissen, _______ das Meeting heute stattfindet. (ob/wann)
+- Ich möchte wissen, _______ das Meeting heute stattfindet. (ob/wann; ask whether it takes place, not its time)
 - Können Sie mir sagen, _______ die Abteilung ist? (ob/wo)
-- Es interessiert mich, _______ Sie hier zufrieden sind. (ob/warum)
+- Es interessiert mich, _______ Sie hier zufrieden sind. (ob/warum; ask whether, not the reason)
 
 **3.** Correct the word order:
 - Ich weiß nicht, wann beginnt das Meeting. → ________________________

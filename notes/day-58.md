@@ -1,5 +1,7 @@
 # Day 58 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-58) · [Optional speaking/listening](supplement-week-12.md#day-58) · [Recall and timing guide](practice-guide.md).
+
 > **Week 12** | **Phase 3** | Mastery & Self-Assessment
 > ⏱ 60 minutes | Level: B2
 
@@ -33,7 +35,7 @@ Instead of always using „werden + Partizip II":
 |-------------|---------|
 | sich lassen + Inf. | Das Problem **lässt sich** lösen. (= kann gelöst werden) |
 | sein + zu + Inf. | Das Ergebnis **ist** zu **berücksichtigen**. (= muss berücksichtigt werden) |
-| sein + Adjektiv auf -bar/-lich | Das Ergebnis **ist bemerkenswert**. |
+| sein + Adjektiv auf -bar | Das Problem **ist lösbar**. (= kann gelöst werden) |
 
 ### 3. Satzanfänge variieren (Varied Sentence Openings)
 
@@ -99,7 +101,7 @@ Listing three items for emphasis and rhythm:
 - KI wird den Unterricht ersetzen. → ________________________
 - Digitales Lernen ist besser als Präsenzunterricht. → ________________________
 
-**5.** Write a paragraph (4-5 sentences) using at least ONE of each stilistic device from today.
+**5.** Write a paragraph (4–5 sentences) using two suitable stylistic devices from today. Use the remaining devices as a reference; do not force all six into a short paragraph.
 
 ---
 

@@ -1,5 +1,7 @@
 # Day 32 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-32) · [Optional speaking/listening](supplement-week-07.md#day-32) · [Recall and timing guide](practice-guide.md). Privacy law is simplified for language practice; consult official guidance for compliance.
+
 > **Week 7** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -95,13 +97,13 @@ Die Datenschutz-Grundverordnung (DSGVO) trat am 25. Mai 2018 in Kraft und gilt a
 
 **Die wichtigsten Regeln**
 
-Laut der DSGVO dürften Unternehmen persönliche Daten nur mit ausdrücklicher Zustimmung der Nutzer sammeln. Jeder Bürger habe das Recht zu erfahren, welche Daten über ihn gespeichert seien. Außerdem könne man die Löschung seiner Daten verlangen — das sogenannte „Recht auf Vergessenwerden".
+Ein Datenschutzberater erklärt, Unternehmen dürften personenbezogene Daten nur auf einer geeigneten Rechtsgrundlage verarbeiten. Eine Einwilligung sei eine mögliche Grundlage, aber nicht die einzige. Betroffene hätten ein Auskunftsrecht und könnten unter bestimmten Voraussetzungen die Löschung ihrer Daten verlangen — das sogenannte „Recht auf Vergessenwerden".
 
 Ein Sprecher der EU-Kommission erklärte, die DSGVO stelle den Menschen in den Mittelpunkt. Nicht die Unternehmen, sondern die Bürger sollten die Kontrolle über ihre Daten haben.
 
 **Auswirkungen auf Unternehmen**
 
-Für Unternehmen habe die DSGVO erhebliche Konsequenzen. Sie müssten einen Datenschutzbeauftragten ernennen, die Zustimmung der Nutzer dokumentieren und Datenlecks innerhalb von 72 Stunden melden. Bei Verstößen drohen Strafen von bis zu 20 Millionen Euro oder vier Prozent des weltweiten Jahresumsatzes.
+Für Unternehmen habe die DSGVO erhebliche Konsequenzen. Unter bestimmten Voraussetzungen müssten sie einen Datenschutzbeauftragten benennen. Meldepflichtige Verletzungen des Schutzes personenbezogener Daten seien grundsätzlich innerhalb von 72 Stunden nach Bekanntwerden der zuständigen Aufsichtsbehörde zu melden. Je nach Verstoß können Geldbußen bis zu 20 Millionen Euro oder vier Prozent des weltweiten Jahresumsatzes vorgesehen sein.
 
 Kritiker warnten, die Verordnung sei zu bürokratisch und belaste besonders kleine Unternehmen. Befürworter entgegneten, der Schutz persönlicher Daten sei ein Grundrecht und dürfe nicht der Wirtschaft geopfert werden.
 

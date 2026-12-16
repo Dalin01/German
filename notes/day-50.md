@@ -1,5 +1,7 @@
 # Day 50 / 60
 
+> Regular review retained: grammar 20, vocabulary 15, reading 15, writing 10 minutes. [Answer key](answer-keys.md#day-50) · [Optional speaking/listening](supplement-week-10.md#day-50) · [Practice guide](practice-guide.md). Science claims are simplified language practice.
+
 > **Week 10** | **Phase 3** | Advanced B2 & Integration — 🔁 REVIEW DAY
 > ⏱ 60 minutes | Level: B2
 
@@ -35,11 +37,11 @@ At B2, you need to use **all** these clause types fluidly. Here's how they fit t
 
 #### Combined Example
 
-**Die Forscherin verbesserte ihre Methode, indem sie neue Technologien einsetzte, so dass die Ergebnisse so überzeugend waren, als ob kein Zweifel möglich wäre.**
+**Die Forscherin verbesserte ihre Methode, indem sie neue Technologien einsetzte, sodass die Ergebnisse überzeugender wurden. Es schien, als ob kaum noch Zweifel möglich wären.**
 
-(The researcher improved her method by using new technologies, so that the results were so convincing, as if no doubt were possible.)
+(The researcher improved her method by using new technologies, so the results became more convincing. It seemed as if hardly any doubt remained.)
 
-This single sentence uses: **Modalsatz** + **Konsekutivsatz** + **Vergleichssatz**!
+These two sentences combine **Modalsatz**, **Konsekutivsatz** and **Vergleichssatz** without forcing them into an unwieldy sentence.
 
 ---
 
@@ -54,7 +56,7 @@ This single sentence uses: **Modalsatz** + **Konsekutivsatz** + **Vergleichssatz
 
 **2. Transform — Express the same idea with a different clause type:**
 
-a) **Konsekutivsatz → Simple sentence with so... dass:**
+a) **Two statements → Result clause with so... dass:**
   - Er hat intensiv gelernt. Er hat die Prüfung bestanden.
   → _______________________________________________________________
 
@@ -79,7 +81,7 @@ Topic: „Wie kann man den Klimawandel bekämpfen?"
 
 ---
 
-### C. Vocabulary Integration
+## 📝 Vocabulary Integration (15 min)
 
 **Fill in with the correct word from Weeks 9-10 vocabulary:**
 
@@ -94,7 +96,7 @@ Topic: „Wie kann man den Klimawandel bekämpfen?"
 
 ---
 
-### D. Mini-Essay: Science & Education Reflection
+## ✍️ Mini-Essay (10 min) — Science & Education Reflection
 
 **Aufgabe:** Schreiben Sie einen kurzen Aufsatz (8-10 Sätze) zum Thema:
 

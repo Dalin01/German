@@ -1,5 +1,7 @@
 # Day 60 / 60 🎓
 
+> Regular final session: grammar 20, vocabulary/self-check 15, reading comparison 15, writing 10 minutes. [Final guidance](answer-keys.md#day-60) · [Optional speaking/listening](supplement-week-12.md#day-60) · [telc practice](telc-practice.md).
+
 > **Week 12** | **Phase 3** | Mastery & Self-Assessment — 🔁 FINAL REVIEW
 > ⏱ 60 minutes | Level: B2
 
@@ -19,43 +21,43 @@
 
 | Week | Day | Grammar Topic | Key Concept |
 |------|-----|--------------|-------------|
-| 1 | 1 | Konjunktiv II Grundlagen | würde + Inf., wäre, hätte |
-| 1 | 2 | Relativsätze Advanced | Complex relative pronouns (was, wo, worüber) |
-| 1 | 3 | Passiv (Vorgangs- & Zustandspassiv) | wird gemacht vs. ist gemacht |
-| 1 | 4 | Indirekte Rede & Konjunktiv I | Er sagt, er sei... |
-| 2 | 6 | Temporale Nebensätze | als, wenn, nachdem, bevor, während, seitdem |
-| 2 | 7 | Kausale & Finale Nebensätze | weil, da, damit, um...zu |
-| 2 | 8 | Konzessive Nebensätze | obwohl, trotzdem, dennoch |
-| 2 | 9 | Konditionalsätze | wenn, falls + Konjunktiv II |
-| 3 | 11 | Verben mit Präpositionen | sich freuen auf/über, warten auf |
-| 3 | 12 | Präpositionale Pronomen | darauf, worauf, damit, wofür |
-| 3 | 13 | Adjektivdeklination Complete | Strong/Weak/Mixed |
-| 3 | 14 | n-Deklination | der Student → den/dem Studenten |
+| 1 | 1 | Präsens | Regular and irregular verb forms |
+| 1 | 2 | Perfekt vs. Präteritum | Tense choices in context |
+| 1 | 3 | Trennbare/untrennbare Verben | Prefix position and participles |
+| 1 | 4 | Dativ/Akkusativ-Präpositionen | Fixed cases and spatial relationships |
+| 2 | 6 | Konjunktiv II | würde + infinitive |
+| 2 | 7 | Konjunktiv II short forms | hätte, wäre, könnte, sollte |
+| 2 | 8 | Nebensätze | weil, dass, obwohl; verb-final |
+| 2 | 9 | Relativsätze | Nominativ/Akkusativ; Dativ on Day 10 |
+| 3 | 11 | Passiv Präsens | wird gemacht |
+| 3 | 12 | Passiv Präteritum/Perfekt | wurde gemacht; ist gemacht worden |
+| 3 | 13 | Infinitivsätze mit zu | intention, complement and purpose |
+| 3 | 14 | Indirekte Fragen | question word/ob + verb-final |
 | 4 | 16 | Futur I (Vermutung) | Er wird wohl krank sein. |
-| 4 | 17 | Temporale Nebensätze II | sobald, solange, bis |
+| 4 | 17 | Temporale Nebensätze | als, wenn, bevor, nachdem |
 | 4 | 18 | Lokale Präpositionen | entlang, gegenüber, jenseits |
-| 4 | 19 | Adjektivdeklination Typ 1-2 | dieser/jener + adj endings |
+| 4 | 19 | Adjektivdeklination Typ 1 | definite articles; Typ 2 on Day 20 |
 
 #### Phase 2 (Weeks 5-8): Advanced Structures
 
 | Week | Day | Grammar Topic | Key Concept |
 |------|-----|--------------|-------------|
-| 5 | 21 | Adjektivdeklination Typ 3 | einige, mehrere, andere + adj |
+| 5 | 21 | Adjektivdeklination Typ 3 & comparison | article-free phrases; comparative/superlative |
 | 5 | 22 | Konjunktiv II Vergangenheit | hätte gemacht, wäre gegangen |
-| 5 | 23 | Konzessivsätze Advanced | obschon, wenn auch, selbst wenn |
+| 5 | 23 | Konzessivsätze | obwohl, trotzdem, dennoch, trotz |
 | 5 | 24 | Partizip I/II als Adjektive | die lachende Frau, das gelesene Buch |
 | 6 | 26 | Passiv mit Modalverben | muss gemacht werden |
 | 6 | 27 | Nominalisierung | verb/adj → noun |
-| 6 | 28 | Kausale & Finale NS Advanced | zumal, infolgedessen |
+| 6 | 28 | Kausale & Finale Nebensätze | da, weil, denn; damit, um … zu |
 | 6 | 29 | Doppelkonnektoren | sowohl...als auch, weder...noch |
 | 7 | 31 | Konjunktiv I (Indirekte Rede) | sei, habe, könne |
-| 7 | 32 | Erweiterte Partizipialphrasen | die von...durchgeführte Studie |
-| 7 | 33 | Modalpartikeln | doch, mal, ja, halt, eben |
-| 7 | 34 | Funktionsverbgefüge (NVV) | eine Rolle spielen, Einfluss nehmen |
+| 7 | 32 | Konjunktiv I continued | replacement forms, modal and passive reporting |
+| 7 | 33 | Erweiterte Partizipialphrasen | die von … durchgeführte Studie |
+| 7 | 34 | Modalpartikeln | doch, mal, ja, halt, eben; FVG on Day 35 |
 | 8 | 36 | Plusquamperfekt | nachdem er gegangen war |
 | 8 | 37 | Futur II | wird gemacht haben |
 | 8 | 38 | Subjektlose Passivkonstruktionen | Es wird getanzt. |
-| 8 | 39 | Konditionalsätze Advanced | falls, sofern, vorausgesetzt |
+| 8 | 39 | Konditionalsätze | wenn, falls, sofern; unreal conditions on Day 40 |
 
 #### Phase 3 (Weeks 9-12): Integration & Mastery
 
@@ -80,11 +82,11 @@
 
 ---
 
-## 📝 Final Self-Assessment (15 min)
+## 📝 Vocabulary Recall & Self-Assessment (15 min)
 
 ### A. Grammar Confidence Check
 
-Rate yourself honestly (1 = need more work, 5 = exam-ready):
+Rate perceived confidence honestly (1 = need more work, 5 = confident in practice). These ratings are not evidence of exam readiness. Use a few minutes here, then focus on the vocabulary recall below.
 
 | Area | Rating | Action Needed |
 |------|--------|--------------|
@@ -103,11 +105,7 @@ Rate yourself honestly (1 = need more work, 5 = exam-ready):
 | Error self-correction (CAVE) | ___ /5 | |
 | **Total** | ___ /65 | |
 
-**Score Guide:**
-- 55-65: Exam-ready! Go take that B2 test.
-- 40-54: Strong foundation. Review weak areas for 1-2 weeks, then take the exam.
-- 25-39: Good progress. Focus on weak areas and work through review days again.
-- Under 25: Continue studying. Revisit Phase 1 and 2 topics before moving on.
+**Use the ratings:** Select your two least confident areas for further practice. A high total does not certify B2 or predict a pass. Use official timed tasks and feedback on all subtests, including paired speaking, to decide readiness.
 
 ### B. Vocabulary Self-Check
 
@@ -122,9 +120,9 @@ Write **5 words** you learned in each phase from memory:
 **Phase 3 (Kunst, Wissenschaft, abstrakte Konzepte):**
 1. ________ 2. ________ 3. ________ 4. ________ 5. ________
 
-### C. Writing Self-Check
+## 📚 Reading Comparison (15 min) — Day 1 and Day 59
 
-Re-read your writing from **Day 1** and compare it to your writing from **Day 59**.
+Read the course texts from **Day 1** and **Day 59**: spend 5 minutes comparing vocabulary and sentence structure, then 5 summarising their differences with examples. Use the final 5 minutes to compare your own writing from those days in the table below. If you have not completed them, compare the model/course texts instead and do not claim personal improvement.
 
 | Aspect | Day 1 | Day 59 | Improvement? |
 |--------|-------|--------|-------------|
@@ -137,11 +135,13 @@ Re-read your writing from **Day 1** and compare it to your writing from **Day 59
 
 ---
 
-## 📚 Final Writing Test (15 min)
+## ✍️ Final Writing Practice (10 min)
 
-### Aufgabe: Vollständige B2-Erörterung
+### Aufgabe: Kurze B2-Erörterung
 
-Write a complete B2 essay (12-15 sentences). Choose ONE topic:
+Keep the original topic below, but write **8–10 sentences**: plan 1 minute, write 7, check 2. Use a short introduction, a benefit, a drawback, your opinion and a conclusion. The longer outline is a reference, not extra compulsory writing. Select useful structures rather than forcing every checklist item into this short task. This is not a full telc email simulation; see [the separate 30-minute task](telc-practice.md#writing-practice).
+
+Write a short B2 argumentation text (8–10 sentences). Choose ONE topic:
 
 **A)** „Sollte Künstliche Intelligenz im Bildungswesen stärker eingesetzt werden?"
 **B)** „Hat die Globalisierung mehr Vor- oder Nachteile?"
@@ -202,13 +202,14 @@ Write a complete B2 essay (12-15 sentences). Choose ONE topic:
 
 | Metric | Value |
 |--------|-------|
-| Study days completed | 60 / 60 |
-| Grammar topics covered | 48+ |
-| Vocabulary words learned | ~400+ |
-| Texts read | 60+ |
-| Writing exercises completed | 60+ |
-| Review days | 12 |
-| Total study time | ~60 hours |
+| Planned study days | 60 |
+| Study days actually completed | ___ / 60 |
+| Grammar topics confidently used | Record from your practice |
+| Vocabulary actively recalled | Record; do not assume every listed word is learned |
+| Texts actually read | ___ |
+| Writing exercises actually completed | ___ |
+| Scheduled review days | 12 |
+| Planned study time | 60 hours; record actual time separately |
 
 ---
 

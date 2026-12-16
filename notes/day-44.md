@@ -1,5 +1,7 @@
 # Day 44 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-44) · [Optional speaking/listening](supplement-week-09.md#day-44) · [Recall and timing guide](practice-guide.md).
+
 > **Week 9** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 
@@ -55,7 +57,7 @@ The **noun** often appears in the **Mittelfeld**, and the **verb** goes to the *
 
 **1.** Ersetzen Sie das einfache Verb durch eine NVV:
 - Die Kritikerin **kritisiert** den Film scharf. → Die Kritikerin _____________ an dem Film.
-- Der Regisseur **beeinflusst** die Filmbranche. → Der Regisseur _____________ die Filmbranche.
+- Der Regisseur **beeinflusst** die Filmbranche. → Der Regisseur _____________ auf die Filmbranche _____________.
 - Wir müssen seine Meinung **berücksichtigen**. → Wir müssen seine Meinung _____________.
 
 **2.** Complete with the correct NVV:

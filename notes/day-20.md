@@ -1,5 +1,7 @@
 # Day 20 / 60
 
+> Regular review retained: 25 + 10 + 15 + 10 = 60 minutes. [Answer key](answer-keys.md#day-20) · [Optional speaking/listening](supplement-week-04.md#day-20) · [Practice guide](practice-guide.md). Cultural descriptions are illustrative, not universal national traits.
+
 > **Week 4** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -35,10 +37,10 @@ Congratulations — you've completed **Phase 1**! This week covered travel, tran
 
 | Conjunction | Use | Tense rule |
 |-------------|-----|------------|
-| **als** | one-time past event | same tense in both clauses |
-| **wenn** | repeated events / present / future | same tense |
-| **bevor** | before | same tense |
-| **nachdem** | after | tense shift (Perfekt → Präsens, Plusquam. → Prät.) |
+| **als** | one-time past event | tense depends on the time relationship |
+| **wenn** | repeated events / present / future | tense depends on the time relationship |
+| **bevor** | before | often same tense; chronology comes from the connector |
+| **nachdem** | after | useful written model: Perfekt → Präsens, Plusquamperfekt → Präteritum |
 
 - **Als ich in München ankam, regnete es.**
 - **Wenn ich reise, packe ich immer zu viel.**
@@ -156,7 +158,7 @@ Ein interessanter Aspekt ist die sprachliche Vielfalt. Deutsche sagen „Tschüs
 
 **Aufgabe:** Schreiben Sie einen Brief an einen Freund / eine Freundin und empfehlen Sie ein Reiseziel in einem deutschsprachigen Land. Erklären Sie, warum die Person dorthin reisen sollte, was es zu sehen gibt und wann die beste Reisezeit ist.
 
-**Länge:** 10–12 Sätze
+**Länge:** 8–10 Sätze; plan 1 minute, write 7, check 2.
 
 **Must include:**
 - 2x Futur I

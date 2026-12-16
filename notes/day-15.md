@@ -1,5 +1,7 @@
 # Day 15 / 60
 
+> Regular review retained: grammar 25, vocabulary 10, reading 15, writing 10 minutes. [Answer key](answer-keys.md#day-15) · [Optional speaking/listening](supplement-week-03.md#day-15) · [Practice guide](practice-guide.md). Work-culture descriptions are simplified practice, not universal rules.
+
 > **Week 3** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -118,7 +120,7 @@ Es ist ratsam, früh mit der Jobsuche zu beginnen. Deutsche Unternehmen erwarten
 
 **Aufgabe:** Schreiben Sie einen Text über Ihren Traumjob. Erklären Sie, warum Sie diesen Job möchten und was Sie dafür tun müssen. Verwenden Sie die Grammatik aus Woche 3.
 
-**Länge:** 10-12 Sätze
+**Länge:** 8–10 Sätze; plan 1 minute, write 7, check 2.
 
 **Must include:**
 - 2x Passive voice (any tense)

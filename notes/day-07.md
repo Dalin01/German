@@ -1,5 +1,7 @@
 # Day 7 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-07) · [Optional speaking/listening](supplement-week-02.md#day-07) · [Recall and timing guide](practice-guide.md).
+
 > **Week 2** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -27,7 +29,7 @@ These verbs have special Konjunktiv II forms that are used instead of würde:
 ### Usage Patterns
 
 **1. Polite Requests with Modal Verbs**
-Much more common than würde + infinitive:
+These short forms are often more idiomatic with sein, haben and modal verbs; politeness depends on context and tone, not simply the form:
 - ***Könnten** Sie mir bitte helfen?* (vs. *Würden Sie mir helfen können?*)
 - ***Dürfte** ich mal fragen?* (vs. *Würde ich fragen dürfen?*)
 

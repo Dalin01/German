@@ -1,5 +1,7 @@
 # Day 9 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-09) · [Optional speaking/listening](supplement-week-02.md#day-09) · [Recall and timing guide](practice-guide.md).
+
 > **Week 2** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -106,9 +108,9 @@ Like all subordinate clauses, the **verb goes to the end**:
 **Übung 1:** Choose the correct relative pronoun.
 
 1. Das ist der Student, _______ sehr gut Deutsch spricht. (der/den)
-2. Ich kenne die Lehrerin, _______ alle Schüler mögen. (die/die)
-3. Das Auto, _______ dort steht, gehört meinem Vater. (das/das)
-4. Die Bücher, _______ ich gelesen habe, waren interessant. (die/die)
+2. Ich kenne die Lehrerin, _______ alle Schüler mögen. (die/der)
+3. Das Auto, _______ dort steht, gehört meinem Vater. (das/dem)
+4. Die Bücher, _______ ich gelesen habe, waren interessant. (die/denen)
 
 **Übung 2:** Combine the sentences using relative clauses.
 
@@ -190,7 +192,7 @@ Beantworte die Fragen auf Deutsch:
 
 1. Welche Eigenschaft hat die Großmutter der Autorin besonders geprägt?
 2. Was passierte mit dem Puzzle und wie reagierte die Großmutter?
-3. Welche Rolle spielte Herr Müller in der Autorin Leben?
+3. Welche Rolle spielte Herr Müller im Leben der Autorin?
 4. Was für ein Mensch ist Tom und was schätzt die Autorin an ihm?
 5. Finde 5 verschiedene Relativsätze im Text und bestimme, ob sie Nominativ oder Akkusativ verwenden.
 

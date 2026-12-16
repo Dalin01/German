@@ -1,5 +1,7 @@
 # Day 13 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-13) · [Optional speaking/listening](supplement-week-03.md#day-13) · [Recall and timing guide](practice-guide.md). The university brochure is constructed practice; check real admissions separately.
+
 > **Week 3** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -57,7 +59,7 @@ Infinitive clauses with "zu" are used to express purpose, intention, or to compl
 
 **1.** Complete with zu-infinitive:
 - Ich habe vor, _______ (studieren).
-- Es ist schwer, _______ (konzentrieren).
+- Es ist schwer, _______ (sich konzentrieren).
 - Um Erfolg _______ (haben), muss man hart arbeiten.
 
 **2.** Position "zu" correctly with separable verbs:
@@ -112,7 +114,7 @@ Willkommen an der TU Berlin! Mit über 35.000 Studierenden ist sie eine der grö
 
 **Warum TU Berlin?**
 
-Die TU Berlin bietet Ihnen die Möglichkeit, in einer der innovativsten Städte Europas zu studieren. Es ist unser Ziel, Ihnen nicht nur theorisches Wissen zu vermitteln, sondern Sie auch praktisch auf Ihre Karriere vorzubereiten.
+Die TU Berlin bietet Ihnen die Möglichkeit, in einer der innovativsten Städte Europas zu studieren. Es ist unser Ziel, Ihnen nicht nur theoretisches Wissen zu vermitteln, sondern Sie auch praktisch auf Ihre Karriere vorzubereiten.
 
 **Bachelor-Studiengänge (6-8 Semester):**
 - Informatik: Lernen Sie, moderne Software zu entwickeln

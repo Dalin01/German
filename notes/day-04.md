@@ -3,6 +3,8 @@
 > **Week 1** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
+> Original topic and 20/15/15/10-minute structure retained. [Optional speaking sub-note](supplement-day-04.md): ask about an exchange in a shop.
+
 ---
 
 ## 📖 Grammar (20 min) — Dativ & Akkusativ Review: Prepositions
@@ -14,6 +16,8 @@ Mastering German cases is essential for B2 fluency. Today we focus on **preposit
 These prepositions **always** require accusative case:
 
 **bis, durch, für, gegen, ohne, um, wider**
+
+With **bis**, an article is often absent (*bis Freitag*). In combinations such as *bis zum Bahnhof*, the following preposition determines the case (*zu + Dativ*). Practise the common examples below first.
 
 | Preposition | Meaning | Example |
 |-------------|---------|---------|
@@ -41,13 +45,15 @@ These prepositions **always** require dative case:
 
 ### Wechselpräpositionen (Two-way Prepositions)
 
-These 9 prepositions use **Akkusativ** for movement/direction and **Dativ** for location/position:
+In spatial uses, these 9 prepositions use **Akkusativ** for a destination/change of spatial relationship and **Dativ** for a location, including movement within that location:
 
 **an, auf, hinter, in, neben, über, unter, vor, zwischen**
 
 **Key Question:**
-- **WOHIN?** (where to?) → **Akkusativ** (movement)
+- **WOHIN?** (where to?) → **Akkusativ** (destination)
 - **WO?** (where?) → **Dativ** (location)
+
+Movement alone does not decide the case: *Ich laufe im Park* (within the park, Dativ) versus *Ich laufe in den Park* (into it, Akkusativ). Fixed verb/preposition combinations must be learned separately: *an einem Projekt arbeiten; über ein Problem sprechen*.
 
 | Preposition | Akkusativ (movement) | Dativ (location) |
 |-------------|---------------------|------------------|
@@ -85,7 +91,7 @@ Common preposition + article combinations:
 
 1. Ich gehe heute **zu** _______ (die/der) Ärztin.
 2. Das Geschenk ist **für** _______ (mein/meinen) Bruder.
-3. Der Schlüssel liegt **auf** _______ (der/den) Tisch.
+3. Der Schlüssel liegt **auf** _______ (dem/den) Tisch.
 4. Sie kommt **aus** _______ (die/der) Türkei.
 5. Wir fahren **in** _______ (die/der) Stadt. [movement]
 
@@ -106,12 +112,14 @@ Common preposition + article combinations:
 
 ## 📝 Wortschatz (15 min) — Einkaufen & Geschäfte (Shopping & Stores)
 
+Use 3 minutes for recall from earlier lessons, 8 for the table, and 4 to produce four personal sentences. Select 5–8 active words and review them next session, one week later and one month later. The rest remain reference vocabulary.
+
 | Deutsch | Artikel | Plural | English | Beispielsatz |
 |---------|---------|--------|---------|-------------|
 | das Geschäft | das | die Geschäfte | shop/store | *In diesem Geschäft gibt es alles für den Haushalt.* |
 | der Supermarkt | der | die Supermärkte | supermarket | *Im Supermarkt kaufe ich Lebensmittel ein.* |
 | die Bäckerei | die | die Bäckereien | bakery | *In der Bäckerei riecht es immer nach frischem Brot.* |
-| die Apotheke | die | die Apotheken | pharmacy | *Medikamente bekommt man nur in der Apotheke.* |
+| die Apotheke | die | die Apotheken | pharmacy | *Verschreibungspflichtige Medikamente bekommt man in der Apotheke.* |
 | die Buchhandlung | die | die Buchhandlungen | bookstore | *In der Buchhandlung blättere ich gern in neuen Büchern.* |
 | das Kaufhaus | das | die Kaufhäuser | department store | *Im Kaufhaus kann man alles unter einem Dach kaufen.* |
 | der Markt | der | die Märkte | market | *Auf dem Markt ist das Gemüse besonders frisch.* |
@@ -189,6 +197,8 @@ Beantworte die Fragen auf Deutsch:
 
 **Länge:** 8–10 Sätze
 
+Within the 10 minutes: plan (1), write (7), check preposition/case combinations and correct one sentence (2).
+
 **Hilfe:** 
 - Wo warst du? *Ich war **in einem Geschäft**/**in der Stadt**/**auf dem Markt***
 - Was hast du gekauft? *Ich habe **für meine Schwester** ein Geschenk gekauft*
@@ -199,6 +209,21 @@ Beantworte die Fragen auf Deutsch:
 > *(Write your response here)*
 
 ---
+
+## Answer key — check within the existing study blocks
+
+<details>
+<summary>Grammar and reading answers</summary>
+
+**Übung 1:** 1. der; 2. meinen; 3. dem; 4. der; 5. die (destination: into the city).
+
+**Übung 2:** 1. D; 2. A; 3. D; 4. A.
+
+**Übung 3:** 1. Von Montag bis Freitag arbeite ich. 2. für; 3. vor dem.
+
+**Reading — sample answers:** 1. Eine elegante, nicht zu teure Bluse für einen wichtigen Geschäftstermin. 2. Eine weiße Seidenbluse (38, 79 €), eine blaue Baumwollbluse (40, 45 €), eine hellblaue Bluse (38, reduziert auf 39 €). 3. Sie ist ihr zu teuer. 4. Die hellblaue Bluse für 39 €. 5. Innerhalb von 14 Tagen, nach den Bedingungen dieses Geschäfts. This dialogue describes a shop policy, not a universal legal right to exchange purchases in a physical shop.
+
+</details>
 
 ## 🔄 Navigation
 

@@ -1,5 +1,7 @@
 # Day 30 / 60
 
+> Regular review retained: 25 + 10 + 15 + 10 = 60 minutes. [Answer key](answer-keys.md#day-30) · [Optional speaking/listening](supplement-week-06.md#day-30) · [Practice guide](practice-guide.md).
+
 > **Week 6** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -18,7 +20,7 @@ You're halfway through the course! This week introduced powerful tools for forma
 - **Die Umwelt muss geschützt werden.** / **Energie kann gespart werden.**
 
 #### 2. Nominalisierung — Day 27
-Convert verbs → nouns (usually with **-ung**, always feminine):
+Many established nouns end in **-ung** and are feminine; others use different patterns (*schützen → der Schutz*):
 - verschmutzen → die Verschmutzung | entwickeln → die Entwicklung
 - Infinitiv → das + Infinitiv: **das Lernen, das Recyceln**
 
@@ -129,7 +131,7 @@ Je mehr Menschen sich für einen nachhaltigen Lebensstil entscheiden, desto grö
 
 **Aufgabe:** Schreiben Sie eine formelle Beschwerde an die Stadtverwaltung über ein Umweltproblem in Ihrer Gegend (z.B. Müll, Lärm, Luftverschmutzung). Verwenden Sie die Grammatik aus Woche 6.
 
-**Länge:** 10–12 Sätze
+**Länge:** 8–10 Sätze; plan 1 minute, write 7, check 2.
 
 **Must include:**
 - 1x Passiv mit Modalverb

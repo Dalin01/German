@@ -1,5 +1,7 @@
 # Day 51 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-51) · [Optional speaking/listening](supplement-week-11.md#day-51) · [Recall and timing guide](practice-guide.md).
+
 > **Week 11** | **Phase 3** | Exam Preparation & Text Types
 > ⏱ 60 minutes | Level: B2
 
@@ -48,8 +50,8 @@ At B2 level, it's not enough to know the grammar rules — you must also **spot 
 ❌ **Wenn ich reich bin, würde ich ein Haus kaufen.**
 ✅ **Wenn ich reich wäre, würde ich ein Haus kaufen.** (irreal → Konjunktiv II in both clauses)
 
-❌ **Es sieht aus, als ob er krank ist.**
-✅ **Es sieht aus, als ob er krank wäre.** (als ob requires Konjunktiv II)
+**Es sieht aus, als ob er krank ist.** — indicative usage occurs; do not automatically mark it wrong.
+**Es sieht aus, als ob er krank wäre.** — recommended practice form for a hypothetical comparison.
 
 #### 5. Preposition + Case Errors
 
@@ -64,8 +66,8 @@ At B2 level, it's not enough to know the grammar rules — you must also **spot 
 ❌ **Das Buch wurde von den Studenten gelest.**
 ✅ **Das Buch wurde von den Studenten gelesen.** (Partizip II of lesen = gelesen)
 
-❌ **Das Problem wird gelöst werden müssen.** (Awkward stacking)
-✅ **Das Problem muss gelöst werden.** (simpler = better)
+**Das Problem wird gelöst werden müssen.** — grammatical Futur I with modal passive: it will have to be solved.
+**Das Problem muss gelöst werden.** — simpler present-tense modal passive; natural when the future reference is clear from context. This is a stylistic alternative, not a grammatical correction.
 
 ### Correction Strategy: CAVE
 
@@ -105,7 +107,7 @@ g) Wenn ich mehr Zeit hätte, ich würde mehr forschen.
 h) Er hat sich um ein Stipendium beworben, weil er wollte promovieren.
 → _______________________________________________________________
 
-**2.** The following paragraph contains 8 errors. Find and correct all of them:
+**2.** Find the grammar errors and improve the wording where appropriate. The key distinguishes corrections from optional style changes; do not rely on a fixed error count.
 
 > „Die in 2025 veröffentlichte Studie zeigt, dass die klimatische Veränderungen so gravierend sind, das sofortige Maßnahmen ergriffen werden muss. Indem man reduziert die CO₂-Emissionen, kann man den Klimawandel verlangsamen. Trotz der offensichtlich Dringlichkeit handeln viele Regierungen, als ob das Problem existiert nicht. Es klingt, als ob manche Politiker glauben würden, die Wissenschaft wäre ein Meinungssache."
 
@@ -142,7 +144,7 @@ h) Er hat sich um ein Stipendium beworben, weil er wollte promovieren.
 
 ### Aufgabe: Lektorat (Proofreading Exercise)
 
-The following text was written by a B2 student. It contains **12 grammatical errors**. Find and correct them all.
+The following constructed learner text contains grammatical errors. Find and correct them; see the key rather than relying on a fixed error count.
 
 ---
 

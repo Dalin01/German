@@ -1,5 +1,7 @@
 # Day 17 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-17) · [Optional speaking/listening](supplement-week-04.md#day-17) · [Recall and timing guide](practice-guide.md). Ticket prices and punctuality figures are historical/constructed context, not current data.
+
 > **Week 4** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -43,7 +45,7 @@ The action in the **bevor** clause happens **second** chronologically.
 
 #### 4. nachdem — "after"
 
-The action in the **nachdem** clause happens **first** chronologically. German requires a **tense shift**:
+The action in the **nachdem** clause happens **first** chronologically. In standard written practice, an earlier tense makes this explicit. This is a useful model, not a claim that other tense combinations never occur:
 
 | nachdem clause | main clause |
 |----------------|-------------|
@@ -124,7 +126,7 @@ Wenn man Deutsche nach der Deutschen Bahn fragt, hört man oft einen tiefen Seuf
 
 **Als die Bahn noch pünktlich war**
 
-Als die Deutsche Bundesbahn 1994 privatisiert wurde, hofften viele auf einen modernen, effizienten Service. In den ersten Jahren funktionierte es auch gut: Die Züge waren pünktlich, der Service wurde verbessert, und das ICE-Netz wurde erweitert.
+Als 1994 die Deutsche Bahn AG aus der Bahnreform hervorging, hofften viele auf einen modernen, effizienten Service. Sie wurde als Aktiengesellschaft organisiert und blieb in staatlichem Eigentum. In den folgenden Jahren wurde das ICE-Netz erweitert.
 
 **Verspätungen: Das tägliche Drama**
 
@@ -142,7 +144,7 @@ Die Deutsche Bahn ist wie ein alter Freund: manchmal unpünktlich, manchmal frus
 
 ### Verständnisfragen
 
-1. Wann wurde die Deutsche Bundesbahn privatisiert?
+1. In welchem Jahr entstand die Deutsche Bahn AG durch die Bahnreform?
 2. Wie hoch ist die Pünktlichkeitsrate im Fernverkehr laut dem Text?
 3. Was passiert oft, wenn das Wetter extrem ist?
 4. Was passierte, nachdem das 49-Euro-Ticket eingeführt worden war?

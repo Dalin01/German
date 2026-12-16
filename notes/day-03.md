@@ -3,6 +3,8 @@
 > **Week 1** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
+> Original topic and 20/15/15/10-minute structure retained. [Optional speaking sub-note](supplement-day-03.md): explain a recipe; additional tech listening is separate and optional.
+
 ---
 
 ## 📖 Grammar (20 min) — Trennbare & Untrennbare Verben (Separable & Inseparable Verbs)
@@ -42,7 +44,7 @@ Inseparable verbs use prefixes that **never separate** from the verb stem.
 | erzählen (to tell) | sie erzählt | *Sie **erzählt** eine Geschichte.* |
 | bezahlen (to pay) | wir bezahlen | *Wir **bezahlen** die Rechnung.* |
 
-### Mixed Verbs (Verben mit zwei Möglichkeiten)
+### Verbs with separable and inseparable variants
 
 Some prefixes can be either separable or inseparable, changing the meaning:
 
@@ -52,11 +54,15 @@ Some prefixes can be either separable or inseparable, changing the meaning:
 | übersetzen (setzt...über) | übersetzen | ferry across vs. translate |
 | durchbrechen (bricht...durch) | durchbrechen | break through vs. break completely |
 
+Learn these less common variants in context; their separability depends on meaning and stress. They are not the same category as *mixed verbs* such as *bringen → brachte → gebracht*. Focus today's active practice on the common verbs in the exercises.
+
 ### Perfekt Formation
 
 **Separable verbs**: ge- goes between prefix and stem
 - aufstehen → **aufge**standen
 - einkaufen → **einge**kauft
+
+This is the common pattern, not a universal rule: verbs whose base ends in **-ieren** normally have no *ge-*, even when separable, e.g. *ausprobieren → ausprobiert*.
 
 **Inseparable verbs**: NO ge- prefix
 - verstehen → verstanden
@@ -103,6 +109,8 @@ Some prefixes can be either separable or inseparable, changing the meaning:
 ---
 
 ## 📝 Wortschatz (15 min) — Lebensmittel & Kochen (Food & Cooking)
+
+Use 3 minutes for recall from earlier lessons, 8 for the table, and 4 for four original spoken sentences. Select 5–8 words for active use and review them next session, one week later and one month later; the remaining words are reference vocabulary.
 
 | Deutsch | Artikel | Plural | English | Beispielsatz |
 |---------|---------|--------|---------|-------------|
@@ -179,6 +187,8 @@ Beantworte die Fragen auf Deutsch:
 
 **Länge:** 8–10 Sätze
 
+Within the 10 minutes: plan (1), write (7), check separated prefixes and correct one sentence (2).
+
 **Hilfe:** 
 - Beginne mit den Zutaten: *Ich brauche...*
 - Verwende Zeitangaben: *Zuerst..., dann..., zum Schluss...*
@@ -189,6 +199,21 @@ Beantworte die Fragen auf Deutsch:
 > *(Write your response here)*
 
 ---
+
+## Answer key — check within the existing study blocks
+
+<details>
+<summary>Grammar and reading answers</summary>
+
+**Übung 1:** 1. Ich rufe meine Mutter an. [T] 2. Verstehst du das? [U] 3. Wir räumen das Zimmer auf. [T] 4. Sie erzählt eine Geschichte. [U; assuming singular sie] 5. Er kommt ins Theater mit. [T]
+
+**Übung 2:** 1. Ich bin um sechs Uhr aufgestanden. 2. Sie hat die Frage nicht verstanden. 3. Wir haben im Supermarkt eingekauft.
+
+**Übung 3:** 1. abfährt; 2. versteht; 3. stehst … auf.
+
+**Reading — sample answers:** 1. Etwa 20 Minuten. 2. Paprika, Zucchini, Cocktailtomaten und Knoblauch. 3. Sie behält etwas davon und gibt es bei Bedarf zur Pasta. 4. Mit Salz, Pfeffer und italienischen Kräutern; außerdem streut sie Parmesan darüber. 5. Das Rezept mit Hähnchenbrust.
+
+</details>
 
 ## 🔄 Navigation
 

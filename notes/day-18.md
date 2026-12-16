@@ -1,5 +1,7 @@
 # Day 18 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-18) · [Optional speaking/listening](supplement-week-04.md#day-18) · [Recall and timing guide](practice-guide.md). Visitor figures and event facilities need separate verification.
+
 > **Week 4** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -11,7 +13,7 @@
 
 You already know common local prepositions (in, an, auf, vor, hinter, neben, etc.). Today we focus on **advanced locational prepositions** used heavily in travel and navigation contexts.
 
-### Group 1: Prepositions with Dativ
+### Group 1: Prepositions with Dativ or Genitiv
 
 | Preposition | Meaning | Case | Example |
 |-------------|---------|------|---------|

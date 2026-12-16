@@ -1,5 +1,7 @@
 # Day 27 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-27) · [Optional speaking/listening](supplement-week-06.md#day-27) · [Recall and timing guide](practice-guide.md). Employment and energy figures are not independently verified.
+
 > **Week 6** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -23,7 +25,7 @@ Nominalisierung means converting verbs or adjectives into nouns. This is extreme
 
 ### The Most Common: -ung
 
-Add **-ung** to the verb stem → always **feminine (die)**:
+Many verbs form nouns in **-ung**, which are feminine. This is not a rule for every verb: *schützen → der Schutz*, not *die Schützung*. Learn the established noun with its article:
 
 | Verb | Noun | English |
 |------|------|---------|
@@ -76,7 +78,7 @@ Nominalisierung allows you to compress entire clauses:
 
 ### Übungen (Exercises)
 
-**1.** Nominalize the underlined verbs (use -ung):
+**1.** Nominalize the underlined verbs (use the established noun; not every noun ends in -ung):
 - Man muss die Umwelt **schützen**. → Der _______ der Umwelt ist wichtig.
 - Die Regierung will die Emissionen **reduzieren**. → Die _______ der Emissionen ist geplant.
 - Man muss neue Technologien **entwickeln**. → Die _______ neuer Technologien ist nötig.

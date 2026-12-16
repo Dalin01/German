@@ -1,5 +1,7 @@
 # Day 42 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-42) · [Optional speaking/listening](supplement-week-09.md#day-42) · [Recall and timing guide](practice-guide.md). The literary passage is an original teaching summary, not quoted novel text.
+
 > **Week 9** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 

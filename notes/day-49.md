@@ -1,5 +1,7 @@
 # Day 49 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-49) · [Optional speaking/listening](supplement-week-10.md#day-49) · [Recall and timing guide](practice-guide.md).
+
 > **Week 10** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 

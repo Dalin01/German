@@ -1,5 +1,7 @@
 # Day 34 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-34) · [Optional speaking/listening](supplement-week-07.md#day-34) · [Recall and timing guide](practice-guide.md).
+
 > **Week 7** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 

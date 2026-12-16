@@ -1,5 +1,7 @@
 # Day 48 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-48) · [Optional speaking/listening](supplement-week-10.md#day-48) · [Recall and timing guide](practice-guide.md). Admissions and funding rules are simplified practice, not application guidance.
+
 > **Week 10** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 
@@ -115,7 +117,7 @@ Das Studium in Deutschland hat sich so grundlegend verändert, dass es mit dem S
 
 **Zugang zum Studium**
 
-Die Nachfrage nach bestimmten Studiengängen ist so groß, dass viele Fächer einen Numerus clausus haben. Wer Medizin studieren will, braucht einen Abiturdurchschnitt von 1,0 — die Konkurrenz ist derart intensiv, dass viele Bewerber mehrere Semester warten müssen. Allerdings gibt es auch Studiengänge ohne Zulassungsbeschränkung, in die man sich direkt einschreiben kann.
+Die Nachfrage nach bestimmten Studiengängen ist so groß, dass viele Fächer zulassungsbeschränkt sind. Die Zulassung zum Medizinstudium ist stark umkämpft; Noten, Auswahltests und weitere Kriterien können eine Rolle spielen. Die Konkurrenz ist derart intensiv, dass viele Bewerber nach alternativen Zugangswegen suchen. Allerdings gibt es auch Studiengänge ohne Zulassungsbeschränkung, in die man sich direkt einschreiben kann.
 
 **Finanzierung**
 

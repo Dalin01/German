@@ -1,5 +1,7 @@
 # Day 28 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-28) · [Optional speaking/listening](supplement-week-06.md#day-28) · [Recall and timing guide](practice-guide.md). Actual integration-course formats and eligibility vary.
+
 > **Week 6** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -28,7 +30,7 @@
 | Conjunction | Type | Verb position | Subject rule |
 |-------------|------|---------------|-------------|
 | **damit** | subordinating | END | subjects can differ |
-| **um...zu** | infinitive clause | zu + Infinitiv at end | same subject only |
+| **um...zu** | infinitive clause | zu + Infinitiv at end | for today's exercises, the person performing the purpose action is the same |
 
 **damit** — when the subjects are **different**:
 - **Die Regierung investiert in Solarenergie, damit die Bürger günstigen Strom bekommen.** (The government invests in solar energy so that citizens get cheap electricity.)

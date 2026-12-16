@@ -1,5 +1,7 @@
 # Day 39 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-39) · [Optional speaking/listening](supplement-week-08.md#day-39) · [Recall and timing guide](practice-guide.md). Insurance costs, coverage and deadlines depend on actual contracts; this is not advice.
+
 > **Week 8** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 

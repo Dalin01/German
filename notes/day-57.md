@@ -1,5 +1,7 @@
 # Day 57 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-57) · [Optional speaking/listening](supplement-week-12.md#day-57) · [Recall and timing guide](practice-guide.md). Self-ratings are feedback, not certification or a placement test.
+
 > **Week 12** | **Phase 3** | Mastery & Self-Assessment
 > ⏱ 60 minutes | Level: B2
 

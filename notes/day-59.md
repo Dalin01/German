@@ -1,5 +1,7 @@
 # Day 59 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-59) · [Optional speaking/listening](supplement-week-12.md#day-59) · [Recall and timing guide](practice-guide.md). R/F/N is original comprehension practice, not the exact telc format.
+
 > **Week 12** | **Phase 3** | Mastery & Self-Assessment
 > ⏱ 60 minutes | Level: B2
 
@@ -25,7 +27,7 @@ Today you bring **everything together**. Below is a text that uses nearly every 
 
 **(5)** Einerseits fordern Bildungsexperten mehr Investitionen in frühkindliche Bildung; andererseits fehlen dafür häufig die finanziellen Mittel. Die von der Regierung angekündigten Maßnahmen lassen sich als Schritt in die richtige Richtung bewerten, nichtsdestoweniger bleibt abzuwarten, ob sie tatsächlich umgesetzt werden. Kritiker weisen darauf hin, dass ähnliche Versprechen in der Vergangenheit nicht eingehalten wurden.
 
-**(6)** Meines Erachtens ist Bildung kein Kostenfaktor, sondern eine Investition — in die Wirtschaft, in die Gesellschaft und in die Zukunft jedes einzelnen Menschen. Es wäre wünschenswert, wenn politische Entscheidungsträger diesen Zusammenhang stärker berücksichtigten. Zusammenfassend lässt sich sagen: Je entschlossener wir in Bildung investieren, desto besser werden wir auf die Herausforderungen der Zukunft vorbereitet sein.
+**(6)** Meines Erachtens ist Bildung, eine gemeinsame Aufgabe von Staat und Gesellschaft, kein bloßer Kostenfaktor, sondern eine Investition — in die Wirtschaft, in die Gesellschaft und in die Zukunft jedes einzelnen Menschen. Es wäre wünschenswert, wenn politische Entscheidungsträger diesen Zusammenhang stärker berücksichtigten. Zusammenfassend lässt sich sagen: Je entschlossener wir in Bildung investieren, desto besser werden wir auf die Herausforderungen der Zukunft vorbereitet sein.
 
 ---
 
@@ -107,7 +109,7 @@ Based on the text above ("Bildung als Schlüssel zur Zukunft"), answer:
 5. Die Regierung hat alle angekündigten Maßnahmen umgesetzt. ___
 6. Deutschland gibt mehr für Bildung aus als andere EU-Länder. ___
 
-**Teil B: Zusammenfassung**
+**Teil B: Zusammenfassung** — within reading time, write 3 sentences; the longer version below is optional, not additional compulsory writing.
 
 Fassen Sie den Text in eigenen Worten zusammen (5-6 Sätze). Verwenden Sie:
 - Indirekte Rede (Konjunktiv I): „Der Autor argumentiert, ..."
@@ -118,7 +120,7 @@ Fassen Sie den Text in eigenen Worten zusammen (5-6 Sätze). Verwenden Sie:
 
 > *(Write your response here)*
 
-**Teil C: Stellungnahme**
+**Teil C: Stellungnahme** — within reading time, answer orally; the 5–6-sentence written version below is optional. Keep the separate regular writing block.
 
 Stimmen Sie dem Autor zu? Schreiben Sie eine Stellungnahme (5-6 Sätze).
 - Formelles Register

@@ -1,5 +1,7 @@
 # Day 11 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-11) · [Optional speaking/listening](supplement-week-03.md#day-11) · [Recall and timing guide](practice-guide.md). Advertisements, addresses and figures are fictional practice.
+
 > **Week 3** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -38,8 +40,8 @@ The passive voice (das Passiv) is used when the action is more important than wh
 
 ### By-Agent with "von" or "durch"
 
-- **von** = by a person: **Das Projekt wird von Maria geleitet.** (The project is led by Maria.)
-- **durch** = by means/method: **Die Daten werden durch Computer analysiert.** (The data is analyzed by computers.)
+- **von** often identifies the agent, including people or institutions: **Das Projekt wird von Maria geleitet.**
+- **durch** often identifies a cause or intermediary: **Die Straße wurde durch den Sturm beschädigt.** For tools, **mit** is often natural: **Die Daten werden mit einer Software analysiert.** These are tendencies, not a person/non-person rule.
 
 ### Übungen (Exercises)
 

@@ -1,5 +1,7 @@
 # Day 47 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-47) · [Optional speaking/listening](supplement-week-10.md#day-47) · [Recall and timing guide](practice-guide.md). The science text is simplified; clinical figures are context-dependent.
+
 > **Week 10** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 
@@ -9,7 +11,7 @@
 
 ### The Concept
 
-Vergleichssätze (comparative/hypothetical clauses) express that something **appears** or **seems** to be the case, but isn't necessarily true. They use **Konjunktiv II** to signal the hypothetical nature.
+Vergleichssätze express that something appears to be the case, but is not necessarily true. Practise **Konjunktiv II** for hypothetical comparisons here. Indicative forms can also occur after *als ob*; they are not automatically grammatical errors.
 
 ### Structure
 

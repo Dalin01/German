@@ -1,5 +1,7 @@
 # Day 25 / 60
 
+> Regular review retained: 25 + 10 + 15 + 10 = 60 minutes. [Answer key](answer-keys.md#day-25) · [Optional speaking/listening](supplement-week-05.md#day-25) · [Practice guide](practice-guide.md). The text is language practice, not a substitute for treatment or individual advice.
+
 > **Week 5** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -71,7 +73,8 @@ Conditional: **Wenn ich gesünder gegessen hätte, hätte ich mich besser gefüh
 Some masculine nouns add **-(e)n** in ALL cases except Nominativ singular. These are called "weak nouns" (schwache Nomen).
 
 **Which nouns?**
-- Masculine nouns ending in **-e** referring to people/animals: der Junge, der Kollege, der Kunde, der Patient, der Experte
+- Masculine nouns ending in **-e** referring to people/animals: der Junge, der Kollege, der Kunde, der Experte
+- Other common weak nouns: der Patient, der Student, der Präsident
 - Some masculine nouns from Greek/Latin: der Student, der Präsident, der Journalist, der Therapeut
 - A few others: der Herr (→ Herrn), der Mensch (→ Menschen), der Nachbar (→ Nachbarn)
 
@@ -144,7 +147,7 @@ Obwohl vegetarische und vegane Ernährung immer beliebter werden, muss nicht jed
 
 **Mentale Gesundheit: Das unterschätzte Thema**
 
-Die wachsende Zahl von Burnout-Diagnosen zeigt: Mentale Gesundheit verdient die gleiche Aufmerksamkeit wie körperliche. Trotzdem sprechen viele Menschen nicht gern über psychische Probleme. Meditieren, Achtsamkeitsübungen und regelmäßige Pausen sind keine Schwäche — sie sind anerkannte Therapien.
+Mentale Gesundheit verdient ebenso Aufmerksamkeit wie körperliche. Trotzdem sprechen viele Menschen nicht gern über psychische Probleme. Meditieren, Achtsamkeitsübungen und regelmäßige Pausen können das Wohlbefinden unterstützen; sie ersetzen keine individuell erforderliche medizinische oder psychotherapeutische Behandlung.
 
 Ein gestresster Körper produziert mehr Kortisol, was wiederum zu Schlafstörungen, erhöhtem Blutdruck und einem geschwächten Immunsystem führen kann. Dieser Kreislauf lässt sich durchbrechen: Schon zehn Minuten tägliche Meditation haben laut einer Studie einen messbaren Effekt auf das Wohlbefinden.
 
@@ -166,7 +169,7 @@ Gesund leben ist kein Alles-oder-nichts-Prinzip. Trotz belastender Umstände kan
 
 **Aufgabe:** Ein Freund / eine Freundin schreibt Ihnen, dass er/sie sich gestresst, erschöpft und überarbeitet fühlt. Schreiben Sie eine Antwort mit konkreten Tipps. Verwenden Sie die Grammatik aus Woche 5.
 
-**Länge:** 10–12 Sätze
+**Länge:** 8–10 Sätze; plan 1 minute, write 7, check 2.
 
 **Must include:**
 - 1x Adjektivdeklination Typ 3 (no article)

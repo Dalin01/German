@@ -3,6 +3,8 @@
 > **Week 1** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 
+> Original topic and 20/15/15/10-minute structure retained. [Optional speaking sub-note](supplement-day-01.md): describe your routine and work; includes a clear 60-minute substitution option.
+
 ---
 
 ## 📖 Grammar (20 min) — Präsens: Regular & Irregular Verbs
@@ -22,7 +24,7 @@ Regular verbs follow a predictable pattern. Remove **-en** from the infinitive a
 | ihr | -t | ihr macht |
 | sie/Sie | -en | sie machen |
 
-**Watch out for** verbs whose stem ends in **-t, -d, -n, -m** (after a consonant) — they add an extra **e** before the ending:
+**Watch out for** verbs whose stem ends in **-t/-d**, or certain consonant + **-n/-m** combinations — they often add an extra **e** in the du/er/ihr endings. This is not universal: *lernen → du lernst*.
 - **arbeiten** → du arbeit**e**st, er arbeit**e**t
 - **finden** → du find**e**st, er find**e**t
 
@@ -95,6 +97,8 @@ These three verbs are completely irregular and essential:
 
 ## 📝 Wortschatz (15 min) — Tagesablauf (Daily Routine)
 
+Within these 15 minutes: recall five earlier words for 3 minutes (on Day 1, use words you already know), study the table for 8 minutes, then cover it and produce four personal sentences for 4 minutes. Select 5–8 words for active use; the rest can stay recognition vocabulary. Revisit your selection next session, one week later and one month later.
+
 | Deutsch | Artikel | Plural | English | Beispielsatz |
 |---------|---------|--------|---------|-------------|
 | der Wecker | der | die Wecker | alarm clock | *Der Wecker klingelt um 6 Uhr.* |
@@ -124,7 +128,7 @@ These three verbs are completely irregular and essential:
 
 ### Lesetext
 
-Maria **steht** jeden Morgen um halb sieben auf. Der Wecker **klingelt**, und sie **drückt** ihn sofort aus — sie **schläft** nicht gern weiter. Zuerst **duscht** sie sich und **zieht** sich an. Dann **geht** sie in die Küche und **macht** sich einen Kaffee. Zum Frühstück **isst** sie meistens Müsli mit Joghurt und frischem Obst.
+Maria **steht** jeden Morgen um halb sieben auf. Der Wecker **klingelt**, und sie **schaltet** ihn sofort aus — sie **schläft** nicht gern weiter. Zuerst **duscht** sie sich und **zieht** sich an. Dann **geht** sie in die Küche und **macht** sich einen Kaffee. Zum Frühstück **isst** sie meistens Müsli mit Joghurt und frischem Obst.
 
 Um Viertel vor acht **verlässt** Maria die Wohnung. Sie **fährt** mit der U-Bahn zur Arbeit — das **dauert** ungefähr 25 Minuten. Sie **arbeitet** als Softwareentwicklerin bei einer kleinen Firma in der Nähe vom Marienplatz. Die Arbeit **beginnt** um halb neun.
 
@@ -152,6 +156,8 @@ Beantworte die Fragen auf Deutsch:
 
 **Länge:** 8–10 Sätze
 
+Use the existing 10 minutes: plan (1), write (7), then check verb forms and correct one sentence (2). No extra homework time is required.
+
 **Hilfe:** Beginne mit: *Mein Tag beginnt um ... Uhr. Zuerst ...*
 
 ### Mein Text
@@ -159,6 +165,23 @@ Beantworte die Fragen auf Deutsch:
 > *(Write your response here)*
 
 ---
+
+## Answer key — check within the existing study blocks
+
+<details>
+<summary>Grammar and reading answers</summary>
+
+**Übung 1:** 1. liest; 2. fahren; 3. sprichst; 4. arbeite; 5. essen.
+
+**Übung 2:** 1. Du fährst sehr schnell. 2. Er nimmt das Buch. 3. Ich esse gern Pizza.
+
+**Übung 3:** 1. Sie liest jeden Abend ein Buch. 2. Wir essen um sieben Uhr. 3. Ich spreche Deutsch und Englisch.
+
+**Reading — sample answers:** 1. Um halb sieben. 2. Mit der U-Bahn; ungefähr 25 Minuten. 3. Sie geht mit Kollegen in ein Café und bestellt einen Salat oder eine Suppe; manchmal bringt sie Essen mit. 4. Zweimal pro Woche. 5. Sie hört einen Podcast auf Deutsch, um neue Wörter zu lernen und ihr Hörverständnis zu verbessern.
+
+Other correctly phrased answers with the same meaning are valid.
+
+</details>
 
 ## 🔄 Navigation
 

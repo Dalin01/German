@@ -1,5 +1,7 @@
 # Day 8 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-08) · [Optional speaking/listening](supplement-week-02.md#day-08) · [Recall and timing guide](practice-guide.md).
+
 > **Week 2** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 

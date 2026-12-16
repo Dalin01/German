@@ -1,5 +1,7 @@
 # Day 56 / 60
 
+> Regular session retained. [Complete answer key](answer-keys.md#day-56) · [Optional speaking/listening](supplement-week-12.md#day-56) · [Recall and timing guide](practice-guide.md). This original grammar test and R/F/N exercise are not an official full telc mock.
+
 > **Week 12** | **Phase 3** | Mastery & Self-Assessment
 > ⏱ 60 minutes | Level: B2
 
@@ -93,18 +95,18 @@ Man muss verschiedene Perspektiven berücksichtigen.
 <summary>📝 Klicken für Lösungen — Teil 1</summary>
 
 1. die (Akk. feminine: die Entwicklung)
-2. gewinnen (Verb-end in indem-clause, infinitive)
+2. gewinnen (conjugated present tense, 3rd person plural, verb-final in the indem-clause)
 3. zu (beitragen zu + Dat.)
 4. sind (Passiv Perfekt: sind... gemacht worden)
 5. wurde (Passiv Präteritum)
 6. des enormen (Genitiv: trotz + Gen.)
 7. denen (Dativ Plural after in)
-8. lösen könnte (als ob + Konjunktiv II)
+8. lösen könnte (targeted hypothetical Konjunktiv II; lösen kann also occurs after als ob and is not automatically ungrammatical)
 9. braucht (3rd person singular: Forschung braucht)
 10. mehr (je mehr...)
-11. desto (je... desto)
-12. durchgeführten (Partizip II, Dativ Plural weak ending)
-13. die (Relativpronomen Nominativ Plural)
+11. desto or umso (both are grammatical with je)
+12. durchgeführten (Partizip II, Nominativ Plural after die; weak ending)
+13. die or welche (both are relative pronouns in Nominativ Plural here)
 14. erfolgreicher (Komparativ)
 15. kein (Luxus is masculine: kein Luxus)
 
@@ -116,7 +118,7 @@ Man muss verschiedene Perspektiven berücksichtigen.
 1. Obwohl die Studie erfolgreich **war**, gab es Kritik. (verb-final in Nebensatz)
 2. Er hat sich um ein Stipendium an der Universität München **beworben**. (Partizip II)
 3. Trotz des **schlechten** Wetters fand die Konferenz statt. (Genitiv adjective ending)
-4. Die Forscherin hofft, ihre Hypothese beweisen **zu** können. (Infinitivsatz: no dass)
+4. Die Forscherin hofft, **dass sie ihre Hypothese beweisen kann**. Alternatively: Die Forscherin hofft, ihre Hypothese beweisen **zu können**. Do not combine dass with an unconjugated zu-infinitive clause.
 5. Es sieht aus, als ob die Lösung einfacher **wäre** als gedacht. (als ob + Konj. II, verb-final)
 6. Man kann sich verbessern, indem man **regelmäßig übt**. (verb-final in indem-clause)
 

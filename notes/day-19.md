@@ -1,5 +1,7 @@
 # Day 19 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-19) · [Optional speaking/listening](supplement-week-04.md#day-19) · [Recall and timing guide](practice-guide.md). Check actual visitor offers and opening times separately.
+
 > **Week 4** | **Phase 1** | B1 Consolidation & B2 Bridge
 > ⏱ 60 minutes | Level: B1/B2
 

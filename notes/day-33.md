@@ -1,5 +1,7 @@
 # Day 33 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-33) · [Optional speaking/listening](supplement-week-07.md#day-33) · [Recall and timing guide](practice-guide.md). The university press release is fictional, not a verified research announcement.
+
 > **Week 7** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -69,7 +71,7 @@ These are interchangeable — the participial version is more formal/compact:
 **1.** Convert the relative clause to a participial phrase:
 - Die Studie, die kürzlich veröffentlicht wurde → Die _______ _______ Studie
 - Die Daten, die von Algorithmen gesammelt werden → Die _______ _______ _______ Daten
-- Ein Roboter, der autonom arbeitend → Ein _______ _______ Roboter
+- Ein Roboter, der autonom arbeitet → Ein _______ _______ Roboter
 
 **2.** Expand the participial phrase:
 - der entwickelte Algorithmus → der **von deutschen Forschern** _______ Algorithmus

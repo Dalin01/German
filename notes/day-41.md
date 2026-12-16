@@ -1,5 +1,7 @@
 # Day 41 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-41) · [Optional speaking/listening](supplement-week-09.md#day-41) · [Recall and timing guide](practice-guide.md). Art-history descriptions are simplified teaching summaries.
+
 > **Week 9** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 

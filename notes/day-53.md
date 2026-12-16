@@ -1,5 +1,7 @@
 # Day 53 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-53) · [Optional speaking/listening](supplement-week-11.md#day-53) · [Recall and timing guide](practice-guide.md).
+
 > **Week 11** | **Phase 3** | Exam Preparation & Text Types
 > ⏱ 60 minutes | Level: B2
 
@@ -132,7 +134,7 @@ _______________________________________________________________
 
 ### Practice: Insert the Correct Redemittel
 
-1. Deutschland hat keine Studiengebühren. ________, bewerben sich viele internationale Studierende.
+1. Deutschland hat in vielen Studiengängen keine Studiengebühren. ________ bewerben sich viele internationale Studierende.
 2. Die Studie zeigte, dass Online-Lernen effektiv sein kann. ________ ist es wichtig, auch persönlichen Kontakt zu ermöglichen.
 3. Die Digitalisierung verändert die Arbeitswelt. ________ müssen Universitäten ihre Studiengänge anpassen.
 4. ________ die Kosten ________, ist Deutschland günstiger als Großbritannien oder die USA.
@@ -145,7 +147,7 @@ _______________________________________________________________
 
 **Die Bedeutung von Mehrsprachigkeit in der modernen Welt**
 
-In einer globalisierten Welt spielen Fremdsprachen eine immer wichtigere Rolle. Wie bereits erwähnt in zahlreichen Studien, fördert Mehrsprachigkeit nicht nur die kognitive Entwicklung, sondern verbessert auch die beruflichen Chancen.
+In einer globalisierten Welt spielen Fremdsprachen eine immer wichtigere Rolle. Wie in zahlreichen Studien untersucht wurde, kann Mehrsprachigkeit nicht nur die kognitive Entwicklung fördern, sondern auch die beruflichen Chancen verbessern.
 
 In diesem Zusammenhang ist es bemerkenswert, dass Deutschland, trotz seiner wirtschaftlichen Stärke, in der Fremdsprachenausbildung hinter einigen europäischen Nachbarländern zurückbleibt. Vor diesem Hintergrund haben mehrere Bundesländer begonnen, den Fremdsprachenunterricht bereits in der Grundschule einzuführen. Dies hat zur Folge, dass Kinder heute früher mit einer zweiten Sprache in Berührung kommen als noch vor zwanzig Jahren.
 

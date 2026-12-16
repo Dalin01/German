@@ -1,5 +1,7 @@
 # Day 52 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-52) · [Optional speaking/listening](supplement-week-11.md#day-52) · [Recall and timing guide](practice-guide.md). The reading passage is constructed, not an attributed authentic source.
+
 > **Week 11** | **Phase 3** | Exam Preparation & Text Types
 > ⏱ 60 minutes | Level: B2
 
@@ -9,7 +11,7 @@
 
 ### Why Transformations?
 
-B2 requires **flexibility** — expressing the same idea in different grammatical structures. This skill is tested directly in exams and shows true mastery.
+B2 benefits from flexibility: expressing an idea with different grammatical structures. These transformation exercises support that skill; they are not a standalone subtest in general telc Deutsch B2.
 
 ### Transformation Types
 

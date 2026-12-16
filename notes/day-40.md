@@ -1,5 +1,7 @@
 # Day 40 / 60
 
+> Regular review retained: 25 + 10 + 15 + 10 = 60 minutes. [Answer key](answer-keys.md#day-40) · [Optional speaking/listening](supplement-week-08.md#day-40) · [Practice guide](practice-guide.md). Economic rankings, pay and benefits figures are simplified/unverified practice context.
+
 > **Week 8** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -41,9 +43,9 @@ Unreal conditionals describe **hypothetical, impossible, or counterfactual** sit
 - **Wenn ich mehr Geld hätte, würde ich investieren.** (If I had more money, I would invest.)
 - **Wenn er reich wäre, müsste er nicht arbeiten.** (If he were rich, he wouldn't have to work.)
 
-**Past unreal:** Wenn + K.II Vergangenheit..., K.II Vergangenheit...
+**Past unreal and mixed-time conditions:** Use past Konjunktiv II for a past condition; the result can refer either to the past or to now.
 - **Wenn ich früher gespart hätte, hätte ich jetzt ein Haus.** (If I had saved earlier, I would have a house now.)
-- **Wenn die Firma nicht insolvent gegangen wäre, hätten 500 Leute ihren Job behalten.** (If the company hadn't gone bankrupt, 500 people would have kept their jobs.)
+- **Wenn die Firma nicht insolvent geworden wäre, hätten 500 Leute ihren Job behalten.** (If the company hadn't gone bankrupt, 500 people would have kept their jobs.)
 
 **Without *wenn* (verb-first):**
 - **Hätte ich mehr gespart, könnte ich mir das leisten.**
@@ -88,7 +90,7 @@ In Deutschland wird strukturiert und pünktlich gearbeitet. Wenn eine Besprechun
 
 Das durchschnittliche Bruttogehalt liegt bei etwa 45.000 Euro jährlich. Davon werden Steuern und Sozialabgaben abgezogen, sodass netto etwa 60 Prozent übrig bleiben. Falls man arbeitslos wird, zahlt die Arbeitslosenversicherung bis zu 67 Prozent des letzten Gehalts — sofern man mindestens zwölf Monate eingezahlt hat.
 
-Die Rente wird über ein Umlageverfahren finanziert: Die Beiträge der heutigen Arbeitnehmer finanzieren die Renten der heutigen Rentner. Da die Bevölkerung altert, steht das System unter Druck. Wenn man bis 67 gearbeitet haben wird, wird die staatliche Rente allein wahrscheinlich nicht reichen.
+Die Rente wird über ein Umlageverfahren finanziert: Die Beiträge der heutigen Arbeitnehmer finanzieren die Renten der heutigen Rentner. Da die Bevölkerung altert, steht das System unter Druck. Bis zum Ruhestand wird man viele Jahre gearbeitet haben. Ob die staatliche Rente allein reicht, hängt von der persönlichen Situation ab.
 
 **Zukunft der Arbeit**
 

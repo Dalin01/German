@@ -1,5 +1,7 @@
 # Day 45 / 60
 
+> Regular review retained: grammar 20, vocabulary 15, reading 15, writing 10 minutes. [Answer key](answer-keys.md#day-45) · [Optional speaking/listening](supplement-week-09.md#day-45) · [Practice guide](practice-guide.md).
+
 > **Week 9** | **Phase 3** | Advanced B2 & Integration — 🔁 REVIEW DAY
 > ⏱ 60 minutes | Level: B2
 
@@ -9,7 +11,7 @@
 
 ### Grammar Review (20 min)
 
-Today we consolidate the three grammar topics from this week:
+Today we consolidate the four grammar topics from this week:
 1. **Genitiv-Präpositionen & Gebrauch** (Day 41)
 2. **Genitiv in komplexen Nominalphrasen** (Day 42)
 3. **Appositionen** (Day 43)
@@ -84,7 +86,7 @@ At B2 level, your writing must flow logically. Here are essential connectors org
 
 ---
 
-### C. Mixed Vocabulary Review
+## 📝 Mixed Vocabulary Review (15 min)
 
 **Match the German word with the definition:**
 
@@ -114,7 +116,7 @@ Allerdings hat die Geschichte des 20. Jahrhunderts, insbesondere die Zeit des Na
 
 Im Gegensatz dazu bringt die jüngere Generation, die die Mauer nie erlebt hat, eine neue Perspektive zum Ausdruck. Einerseits nehmen sie Bezug auf die Geschichte ihrer Eltern und Großeltern, andererseits definieren sie ihre Identität zunehmend durch europäische und globale Einflüsse.
 
-Hinzu kommt, dass Deutschland trotz seiner komplexen Vergangenheit heute als kulturell offenes Land gilt. Die Berlinale, die Documenta in Kassel und die Frankfurter Buchmesse, drei der wichtigsten Kulturveranstaltungen weltweit, leisten jedes Jahr einen enormen Beitrag zum internationalen Kulturaustausch.
+Hinzu kommt, dass Deutschland trotz seiner komplexen Vergangenheit heute als kulturell offenes Land gilt. Die Berlinale, die Documenta in Kassel und die Frankfurter Buchmesse, drei bedeutende Kulturveranstaltungen, leisten einen großen Beitrag zum internationalen Kulturaustausch. Die Documenta findet im Abstand von fünf Jahren statt.
 
 Zusammenfassend lässt sich sagen, dass die deutsche Kulturidentität, geprägt von der Last der Geschichte und dem Optimismus der Gegenwart, ein ständiger Prozess der Neuerfindung ist.
 

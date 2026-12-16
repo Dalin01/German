@@ -1,5 +1,7 @@
 # Day 46 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-46) · [Optional speaking/listening](supplement-week-10.md#day-46) · [Recall and timing guide](practice-guide.md). University fees and support eligibility require separate checking.
+
 > **Week 10** | **Phase 3** | Advanced B2 & Integration
 > ⏱ 60 minutes | Level: B2
 
@@ -126,7 +128,7 @@ Allerdings steht das Bildungssystem auch vor Herausforderungen. Je mehr internat
 2. Was ist BAföG?
 3. Nennen Sie zwei deutsche Forschungseinrichtungen.
 4. Welche Herausforderungen hat das deutsche Hochschulsystem?
-5. Finden Sie 2 Partizipialkonstruktionen und 2 korrelative Konstruktionen im Text.
+5. Finden Sie die erweiterte adjektivische Partizipialkonstruktion und 2 korrelative Konstruktionen im Text. Ergänzen Sie eine eigene Partizipialkonstruktion.
 
 ---
 

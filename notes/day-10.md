@@ -1,11 +1,13 @@
 # Day 10 / 60
 
+> Regular review retained: 20 + 15 + 15 + 10 = 60 minutes. [Answer key](answer-keys.md#day-10) · [Optional speaking/listening](supplement-week-02.md#day-10) · [Recall and timing guide](practice-guide.md).
+
 > **Week 2** | **Phase 1** | B1 Consolidation & B2 Bridge  
 > ⏱ 60 minutes | Level: B1/B2 | **⭐ WEEK 2 REVIEW DAY ⭐**
 
 ---
 
-## 🔄 Weekly Review (25 min) — Days 6-9 Grammar Recap
+## 🔄 Weekly Review (20 min) — Days 6-9 Grammar Recap
 
 ### Grammar Summary: Week 2
 
@@ -16,7 +18,7 @@
 
 **Day 7: Konjunktiv II — Irregular Forms**
 - Essential forms: hätte, wäre, könnte, sollte, müsste
-- More polite than würde: *Könnten Sie...?* vs. *Würden Sie können...?*
+- More idiomatic with können: *Könnten Sie...?* rather than *Würden Sie können...?* This is not a universal ranking of politeness.
 - Advice with sollte: *Du solltest mehr Sport machen.*
 
 **Day 8: Subordinate Clauses**
@@ -148,16 +150,16 @@ Complete with the correct relative pronoun:
 1. Was für Kommunikation bevorzugt die Großmutter und warum?
 2. Welche Vorteile moderner Kommunikation nennt die Enkelin?
 3. Zu welchem Kompromiss kommen die beiden am Ende?
-4. Finde 3 Relativsätze mit Dativ im Text.
+4. Finde den Relativsatz mit einem Dativpronomen im Text. Ergänze zwei eigene Beispiele mit „dem/der/denen“.
 5. Welche Konjunktiv II-Formen können Sie im Dialog identifizieren?
 
 ---
 
-## ✍️ Extended Writing (15 min) — Generationenkonflikt lösen
+## ✍️ Extended Writing (10 min) — Generationenkonflikt lösen
 
 **Aufgabe:** Beschreibe einen Generationenkonflikt aus deiner Familie oder Umgebung. Erkläre beide Standpunkte und schlage eine Lösung vor. Verwende die Grammatik aus Week 2.
 
-**Länge:** 15–18 Sätze (erweiterte Schreibaufgabe!)
+**Länge:** 8–10 Sätze; plan 1 minute, write 7, check 2. Keep the original topic and use a representative selection of the structures below, not every possible form.
 
 **Muss enthalten:**
 - 3× Konjunktiv II (würde, hätte, könnte, sollte)
@@ -181,12 +183,12 @@ Complete with the correct relative pronoun:
 ## 📊 Week 2 Progress Check
 
 **Grammar mastered:**
-- ✅ Konjunktiv II (polite forms)
-- ✅ Subordinate clauses (weil, dass, obwohl)  
-- ✅ Relative clauses (Nominativ, Akkusativ, Dativ)
-- ✅ Complex sentence structures
+- [ ] Konjunktiv II (polite forms)
+- [ ] Subordinate clauses (weil, dass, obwohl)
+- [ ] Relative clauses (Nominativ, Akkusativ, Dativ)
+- [ ] Complex sentence structures
 
-**Vocabulary learned:** ~100 words (emotions, communication, relationships, personality)
+**Vocabulary:** Record how many items you can actively use, not just recognise. Mark skills above only after demonstrating them.
 
 **Next week preview:** Work & Education (Passive voice, infinitive clauses, indirect questions)
 

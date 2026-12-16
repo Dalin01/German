@@ -1,5 +1,7 @@
 # Day 24 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-24) · [Optional speaking/listening](supplement-week-05.md#day-24) · [Recall and timing guide](practice-guide.md). Burnout statistics and treatment claims are not verified medical guidance.
+
 > **Week 5** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 

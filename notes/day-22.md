@@ -1,5 +1,7 @@
 # Day 22 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-22) · [Optional speaking/listening](supplement-week-05.md#day-22) · [Recall and timing guide](practice-guide.md). The interview is constructed; health examples are not medical recommendations.
+
 > **Week 5** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -76,8 +78,8 @@ The past conditional often appears in *wenn*-clauses:
 - Wir _______ lieber joggen _______ (gehen).
 
 **2.** Rewrite as past subjunctive:
-- Ich treibe mehr Sport. → Ich _______ mehr Sport _______ _______.
-- Er geht zum Arzt. → Er _______ zum Arzt _______ _______.
+- Ich treibe mehr Sport. → Ich _______ mehr Sport _______.
+- Er geht zum Arzt. → Er _______ zum Arzt _______.
 
 **3.** Translate into German:
 - If I had eaten healthier, I would have felt better. → ________________________

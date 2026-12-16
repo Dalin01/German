@@ -1,5 +1,7 @@
 # Day 21 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-21) · [Optional speaking/listening](supplement-week-05.md#day-21) · [Recall and timing guide](practice-guide.md). Healthcare descriptions are simplified language practice, not medical or coverage advice.
+
 > **Week 5** | **Phase 2** | Core B2
 > ⏱ 60 minutes | Level: B1/B2
 
@@ -39,7 +41,7 @@ The strong endings mirror the endings of *der/die/das* — except Genitiv maskul
 | Nom. m. | der alt**e** | ein alt**er** | alt**er** |
 | Nom. f. | die alt**e** | eine alt**e** | alt**e** |
 | Nom. n. | das alt**e** | ein alt**es** | alt**es** |
-| Nom. pl. | die alt**en** | — alt**en** | alt**e** |
+| Nom. pl. | die alt**en** | meine/keine alt**en** | alt**e** |
 | Akk. m. | den alt**en** | einen alt**en** | alt**en** |
 | Dat. m. | dem alt**en** | einem alt**en** | alt**em** |
 
@@ -138,7 +140,7 @@ In Deutschland muss jeder Mensch krankenversichert sein. Es gibt zwei Systeme: d
 
 **Freie Arztwahl**
 
-Anders als in vielen anderen Ländern können Patienten in Deutschland ihren Arzt frei wählen. Man braucht keine Überweisung, um einen Facharzt aufzusuchen. Bei akuten Beschwerden bekommt man meistens schnell einen Termin. Chronische Krankheiten werden langfristig vom Hausarzt betreut.
+Patienten können ihren Arzt grundsätzlich frei wählen. Für viele Facharztbesuche ist keine Überweisung nötig; bei bestimmten Fachrichtungen oder Versorgungsmodellen kann sie aber erforderlich sein. Bei akuten Beschwerden sollte man die geeignete medizinische Anlaufstelle kontaktieren. Chronische Krankheiten werden häufig vom Hausarzt mitbetreut.
 
 **Medikamente und Apotheken**
 

@@ -1,5 +1,7 @@
 # Day 54 / 60
 
+> Regular session retained. [Answer key](answer-keys.md#day-54) · [Optional speaking/listening](supplement-week-11.md#day-54) · [Recall and timing guide](practice-guide.md).
+
 > **Week 11** | **Phase 3** | Exam Preparation & Text Types
 > ⏱ 60 minutes | Level: B2
 
